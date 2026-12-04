@@ -58,9 +58,9 @@ All repositories are required to contain the following files:
   * This should include a basic description of your project at minimum, although we also encourage installation notes, a
     user guide, contributor guide, and any other information that someone using your project would want to know.
 
-Beyond those requirements, repository management is up to the individual. However, the `#open-source` channel is
-available for anyone with questions about best practices, repository management, releasing projects, or anything related
-to open source development.
+Beyond those requirements, repository management is up to the individual. However, anyone with questions
+about best practices, repository management, releasing projects, or anything related to open source development can
+ask on Slack.
 
 ## Acronyms
 

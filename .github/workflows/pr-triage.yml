@@ -12,9 +12,6 @@ permissions:
   pull-requests: write
   issues: write
 
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 jobs:
   triage:
     name: Request review from triage team
@@ -27,7 +24,7 @@ jobs:
       # Also posts a comment mentioning the team as a reliable fallback notification,
       # since requestReviewers can silently fail for teams in some org configurations.
       - name: Request review and notify dev-guide-admins
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const pr = context.payload.pull_request.number;

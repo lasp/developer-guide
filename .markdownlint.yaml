@@ -1,9 +1,5 @@
 # Markdownlint configuration for markdownlint-cli2 (Node.js)
 # Rule reference: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
-#
-# This mirrors the exclusions in .mdl_style.rb (used by the Ruby mdl gem)
-# so both tools agree. The .mdlrc / .mdl_style.rb files can be retired once
-# the team is fully on markdownlint-cli.
 
 default: true
 
@@ -13,7 +9,7 @@ default: true
 # for contributors and has no effect on the rendered Sphinx/HTML output.
 MD013: false
 
-# -- Disabled rules (match .mdl_style.rb exclusions) -------------------------
+# -- Disabled rules -----------------------------------------------------------
 MD014: false   # Dollar signs before commands without showing output — allowed
 MD029: false   # Ordered list item prefix — allow repeating "1." style
 MD033: false   # Inline HTML — allowed

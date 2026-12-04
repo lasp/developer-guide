@@ -31,14 +31,3 @@ body:
     attributes:
       label: Sources
       description: Public links the page would draw on or point to.
-  - type: dropdown
-    id: section
-    attributes:
-      label: Section
-      description: Where the page would sit on the site, if you know.
-      options:
-        - Not sure
-        - Programming languages
-        - Data management
-        - Workflows
-        - Other

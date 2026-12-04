@@ -48,7 +48,6 @@ poetry run sphinx-build -W --keep-going -n docs/source docs/source/build
 ### Pre-commit hooks (run automatically on `git commit`)
 
 ```bash
-poetry run pre-commit install          # one-time setup
 poetry run pre-commit run --all-files  # run manually against every file
 ```
 

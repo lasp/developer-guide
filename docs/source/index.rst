@@ -13,8 +13,7 @@ Motivation
 ----------
 
 The motivation for this effort is two-fold:
- - We are motivated by `Goal 3.1 <https://confluence.lasp.colorado.edu/display/DS/2024-2027+Data+Systems+Strategic+Plan#id-20242027DataSystemsStrategicPlan-goal3>`_
-   from the 2024-2027 Data Systems Strategic Plan, which states "Create a set of living DS best practices and training
+ - We are motivated by Goal 3.1 from the 2024-2027 Data Systems Strategic Plan, which states "Create a set of living DS best practices and training
    guides that include standard processes and expectations for common tasks".
  - With the push towards open science and access (see `NASA’s directive SPD-41a <https://science.nasa.gov/researchers/open-science/science-information-policy>`_)
    we hope to also embody this openness in our internal processes.

@@ -34,13 +34,11 @@ GitHub repositories within the LASP organization, and support open source projec
 * Keira Brooks
 * Rita Borelli
 
-If you are interested in joining GLOSS, please reach out to the `#open-source` Slack channel or email a current
-maintainer.
+If you are interested in joining GLOSS, please ask on Slack or email a current maintainer.
 
 ## How to create a repository under the LASP GitHub Organization
 
-To create a repository within the organization, you must send a message to the Slack channel `#open-source` or email one
-of the maintainers with the following information:
+To create a repository within the organization, ask on Slack or email one of the maintainers with the following information:
 
 1. Repository name
 2. Initial maintainer(s)

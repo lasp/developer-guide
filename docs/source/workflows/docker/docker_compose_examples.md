@@ -111,9 +111,6 @@ with a python version and numpy version) that allows testing the library being d
 of numpy and python. The Docker compose file demonstrates how to create a set of services that can be run in parallel
 since these unit tests don't interfere with each other in any way.
 
-For the full repo code, see
-[https://bitbucket.lasp.colorado.edu/projects/SDS/repos/lasp_datetime/browse](https://bitbucket.lasp.colorado.edu/projects/SDS/repos/lasp_datetime/browse)
-
 All tests can be run with the following commands:
 
 `run_tests.sh`:

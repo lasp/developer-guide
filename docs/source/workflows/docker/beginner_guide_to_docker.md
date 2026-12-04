@@ -139,8 +139,7 @@ docker run --platform linux/amd64 docker_tutorial:latest
 
 This will run once, execute the command in `CMD` at the end, and then exit the container. You can see that the container
 has successfully exited with `docker ps -a`. The `CMD` is how most Docker containers that run code without human
-intervention work. For an example of a system where that's operating, you can read the documentation on the [TIM tests
-in Docker](https://confluence.lasp.colorado.edu/display/DS/Containerize+TIM+Processing+-+Base+Image).
+intervention work.
 
 ## Docker Cheat Sheet
 

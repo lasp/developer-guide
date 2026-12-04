@@ -12,7 +12,6 @@
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
 	// "forwardPorts": [],
 
-	// Install the docs dependencies once the container is created.
 	"postCreateCommand": "poetry install",
 
 	// Configure tool-specific properties.

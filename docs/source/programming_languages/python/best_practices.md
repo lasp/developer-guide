@@ -95,7 +95,7 @@ elements_defunct = ...
 ```python
 elements = ...
 active_elements = ...
-defunct_elements ...
+defunct_elements = ...
 ```
 
 #### Other Guidelines
@@ -121,7 +121,7 @@ Prefer raising exceptions to returning multiple types.
 **Yes:**
 
 ```python
-def get_user_name(id: int) -> str
+def get_user_name(id: int) -> str:
     """Retrieves username from database by ID"""
     record = db.get_user(id)
     if record:
@@ -133,7 +133,7 @@ def get_user_name(id: int) -> str
 **No:**
 
 ```python
-def get_user_name(id: int) -> str
+def get_user_name(id: int) -> str:
     """Retrieves username from database by ID"""
     record = db.get_user(id)
     if record:
@@ -376,7 +376,9 @@ context where assumptions can be made about which exceptions are recoverable.
 #### Parsing Messy Data
 
 Without guarantees about the integrity of a data, we frequently need a program to get as much out of the data as
-possible. In this example, we log exceptions raised by parse_csv_record and simply continue on.
+possible. In this example, we log each exception raised by parse_csv_record and keep reading, so that one run reports
+every bad record. Once the file is read, we raise if any record failed, so the caller decides whether a partial result
+is acceptable instead of receiving it silently.
 
 **Resilient Data Processing:**
 
@@ -388,36 +390,37 @@ with open(file) as csv:
     n_parsed_records = 0
     while new_line:
         try:
-            parsed_data.append(parse_csv_record(line))
+            parsed_data.append(parse_csv_record(new_line))
             n_parsed_records += 1
         except CsvRecordParsingError as csv_err:
             n_parsing_failures += 1
             logger.exception(csv_err)  # Logs exception, including stack trace
         new_line = csv.readline()
 if n_parsing_failures:
-    logger.info(f"{n_parsing_failures} parsing failures encountered in {file}. {n_parsed_records} successfully parsed.")
+    raise CsvRecordParsingError(
+        f"{n_parsing_failures} records in {file} failed to parse ({n_parsed_records} parsed). See the log for each failure."
+    )
 ```
 
 #### Connection Retries
 
 No Web API is 100% reliable. Connection errors do occur. Whenever you are making a request to a Web API, it's always a
-good idea to check for timeout errors and other common connection problems (4XX responses) and retry the request. For
+good idea to check for timeout errors and other transient connection problems and retry the request. Do not retry
+errors that another attempt cannot fix, such as 4XX client-error responses, and raise once the retries are used up. For
 example
 
 **Connection Retry:**
 
 ```python
 def resilient_push_data(payload: dict, n_tries: int = 3):
-    while n_tries:
-        n_tries -= 1
+    for attempt in range(1, n_tries + 1):
         try:
-            response = push_data_to_server(data={"payload": True})
-            return response
-        except TimeoutError as timeout_err:
-            logger.error(f"Failed to push data. Connection timed out. {n_tries} remaining.")
-        except ConnectionError is conn_err:
-            logger.error("Failed to push data. Server refused the request.")
-    raise DataPushError(f"Failed to push data.")  # Handle this higher up in the stack, if necessary
+            return push_data_to_server(data=payload)
+        except (TimeoutError, ConnectionError) as conn_err:
+            if attempt == n_tries:
+                # Chain the last error so the caller's traceback shows why the push failed
+                raise DataPushError(f"Failed to push data after {n_tries} attempts.") from conn_err
+            logger.warning(f"Failed to push data (attempt {attempt} of {n_tries}): {conn_err}")
 ```
 
 #### Multiprocessing
@@ -452,9 +455,12 @@ def process_data(data):
         try:
             msg = receiver.recv()
             logger.info(msg)
-        except Exception as comms_error:  # This should really never happen unless your child process blocks forever
-        or dies before it can communicate for some reason.
-            print("Failed to communicate with a child process. You should probably check the logs for that process.")
+        except Exception as comms_error:
+            # This should really never happen unless your child process blocks forever
+            # or dies before it can communicate for some reason.
+            raise RuntimeError(
+                "Failed to communicate with a child process. Check the logs for that process."
+            ) from comms_error
 ```
 
 ### Custom Exceptions
@@ -466,9 +472,7 @@ meanings within the Python standard library. If you wish to impart more specific
 as follows:
 
 ```python
-import Exception
-
-class CsvRecordParsingException(Exception):
+class CsvRecordParsingError(Exception):
     """Exception raised when a single CSV record fails to parse"""
     pass
 ```
@@ -517,8 +521,9 @@ indicate that the `TotalFailureError` was raised as a result of the `UnderstoodB
 try:
     do_a_thing()
 except UnderstoodButNotRecoverableError as really_bad_error:
-    raise TotalFailureError("A bad thing happened. Unfortunately, we can't do anything useful except tell you about
-    it.") from really_bad_error
+    raise TotalFailureError(
+        "A bad thing happened. Unfortunately, we can't do anything useful except tell you about it."
+    ) from really_bad_error
 ```
 
 ### The Finally Clause

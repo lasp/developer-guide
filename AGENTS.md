@@ -56,7 +56,7 @@ Hooks enforce: trailing whitespace, end-of-file newlines, mixed line endings, YA
 merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS credentials/private
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
 **yamllint**, and **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
-outside `CODE_OF_CONDUCT.md` and `pyproject.toml`).
+outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`).
 
 Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`)
 modify files and exit non-zero — just `git add . && git commit` again after they run.

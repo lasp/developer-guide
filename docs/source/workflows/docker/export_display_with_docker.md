@@ -46,5 +46,3 @@ argument) allows the container access to the host machine X socket.
 ## Useful Links
 
 * [Official Docker documentation](https://docs.docker.com/)
-
-*Credit: Content taken from a Confluence guide written by Steven Mueller*

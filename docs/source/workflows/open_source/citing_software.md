@@ -87,5 +87,3 @@ on a case-by-case basis.
 * **DOI** = Digital Object Identifier
 * **API** = Application Programming Interface
 * **SMD** = Science Mission Directorate
-
-Credit: Content taken from a Confluence guide written by Veronica Martinez

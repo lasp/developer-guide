@@ -355,5 +355,3 @@ And you will need some Flyway migration scripts to build up your DB schema howev
 
 * **apk** = Alpine Package Keeper
 * **pip** = Pip Installs Packages
-
-*Credit: Content taken from a Confluence guide written by Gavin Medley and Maxine Hartnett*

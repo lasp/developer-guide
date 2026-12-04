@@ -143,5 +143,3 @@ for operational digital products stewarded by national data centers.
 - **OSTP** = Office of Science and Technology Policy
 - **RDA** = Research Data Alliance
 - **USGS** = United States Geological Survey
-
-Credit: Content adapted from a Confluence guide written by Anne Wilson and Shawn Polson.

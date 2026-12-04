@@ -65,5 +65,3 @@ ask on Slack.
 ## Acronyms
 
 * **GLOSS** = GitHub at LASP Open Source Stewards
-
-*Credit: Content taken from a Confluence guide written by Maxine Hartnett*

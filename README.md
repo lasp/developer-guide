@@ -71,7 +71,7 @@ applied.
 
 ### What happens when you open a pull request
 
-Two automated checks run on every PR:
+These automated checks run on every PR:
 
 1. **GitHub Actions — "Build Sphinx docs"** (~2 min): builds the docs with warnings-as-errors.
    Click **Details** on the check to see the full Sphinx output in the job summary.
@@ -80,7 +80,10 @@ Two automated checks run on every PR:
    the docs will look like if merged. Click **Details** for a direct URL you can open in any
    browser — no login or download required.
 
-Both checks must pass before a PR can be merged.
+3. **pre-commit.ci**: runs the pre-commit hooks and pushes any automatic fixes to the PR branch. Pull those
+   commits before pushing further changes.
+
+All checks must pass before a PR can be merged.
 
 A separate **Link Check** workflow checks every external link once a week and can be run by hand from the
 Actions tab. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
@@ -112,7 +115,8 @@ new file in the nearest `index.rst` toctree.
 ### What is out of scope
 
 * Do not include any credentials, usernames, passwords, etc.
-* Do not include links or references to LASP internal resources
+* Do not include links, URLs or hostnames for LASP internal resources. Where a reader needs to know one exists,
+  name it in plain text
 * Do not include any material that is considered Controlled Unclassified Information (CUI)
 * Do not include informal meeting notes
 

@@ -55,7 +55,8 @@ poetry run pre-commit run --all-files  # run manually against every file
 Hooks enforce: trailing whitespace, end-of-file newlines, mixed line endings, YAML syntax/style,
 merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS credentials/private
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
-**yamllint**, and **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email).
+**yamllint**, and **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
+outside `CODE_OF_CONDUCT.md` and `pyproject.toml`).
 
 Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`)
 modify files and exit non-zero — just `git add . && git commit` again after they run.
@@ -84,7 +85,8 @@ Every guideline page should have these sections (in order):
 - **Markdownlint exclusions** (see `.markdownlint.yaml`): MD013 (line length), MD014 (dollar signs
   before commands), MD029 (ordered list prefix), MD033 (inline HTML), MD034 (bare URLs), MD036
   (emphasis as header).
-- **Codespell**: runs on `.md`, `.rst`, `.yml`; the word `nd` is whitelisted (`ignore-words-list = "nd"` in `pyproject.toml`).
+- **Codespell**: runs on `.md`, `.rst`, `.yml`; `nd`, `ND`, `SORCE` and `sav` are allowed (`--ignore-words-list` in
+  `.pre-commit-config.yaml`, mirrored in `pyproject.toml`).
 - **No prose in `.rst`**: `.rst` files only contain `toctree` directives; all human-readable content belongs in `.md` files.
 - **Scope**: guidelines are recommendations, not mandates. Focus on "How do I apply this concept within LASP Data Systems?" rather than re-explaining broadly documented topics.
 

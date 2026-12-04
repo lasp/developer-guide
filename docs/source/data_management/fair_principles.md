@@ -37,7 +37,7 @@ To view the list of signatories committed to FAIR data, visit the [Statement of 
 ## FAIR Principles
 
 The following are synopsized descriptions of the FAIR principles,
-adopted from [GO FAIR](https://www.go-fair.org/fair-principles/).
+adopted from [GO FAIR](https://www.gofair.foundation/fair-principles).
 
 ### **Findable**
 
@@ -113,7 +113,7 @@ must be well-described to enable replication and/or combination in different set
 - [Metadata Overview](metadata.md)
 - [COPDESS FAIR Data Project](https://copdess.org/enabling-fair-data-project/)
 - [Statement of Commitment to FAIR Data](https://copdess.org/statement-of-commitment/)
-- [GO FAIR Principles](https://www.go-fair.org/fair-principles/)
+- [GO FAIR Principles](https://www.gofair.foundation/fair-principles)
 - [FORCE11](https://www.force11.org/about)
 
 ## Acronyms

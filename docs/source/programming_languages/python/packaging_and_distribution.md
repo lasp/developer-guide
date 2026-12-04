@@ -140,7 +140,7 @@ superseded by pyproject.toml. Documentation on format exists here:
 
 **An example file contents is below:**
 
-```python
+```ini
 [metadata]
 name = lasp_datetime
 author = Jane Doe, John Doe
@@ -203,7 +203,7 @@ package being developed. For example, setuptools_scm is a library for detecting 
 the local git repo, but it is not necessary for using the package, only for building it so we specify it here rather
 than in setup.cfg.
 
-```python
+```toml
 [build-system]
 # Minimum requirements for the build system to execute.
 requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.0"]
@@ -226,7 +226,7 @@ This could be considered the legacy build tool for python projects but it is sti
 people are familiar with. It is so ubiquitous that it is one of only two packages that are installed by default in pip
 virtual environments (with the other being pip itself). Setuptools uses setup.py or setup.cfg (or both).
 
-Documentation: [https://setuptools.readthedocs.io/en/latest/](https://setuptools.pypa.io/en/latest/)
+Documentation: [https://setuptools.pypa.io/en/latest/](https://setuptools.pypa.io/en/latest/)
 
 ### Poetry
 
@@ -254,7 +254,7 @@ archives: [https://packaging.python.org/en/latest/tutorials/packaging-projects/#
 Depending on the build tool you choose, generating distribution archives will be managed differently. For the PyPA
 build tool, it may look like:
 
-```python
+```bash
 # First, ensure the build module is installed from PyPI with
 # pip install build
 
@@ -372,9 +372,8 @@ poetry lock
 poetry install
 poetry version
 poetry build
-PYPI_USERNAME=__token__
-PYPI_TOKEN=<token-copied-from-pypi-account>
-poetry publish  # You will be prompted for your PyPI credentials if you don't provide the environment variables
+export POETRY_PYPI_TOKEN_PYPI=<token-copied-from-pypi-account>
+poetry publish  # Prompts for credentials if no token is set
 ```
 
 #### Poetry Project Configuration Example – Library Package
@@ -386,48 +385,47 @@ poetry publish  # You will be prompted for your PyPI credentials if you don't pr
     # pyproject.toml
     # See: https://python-poetry.org/docs/pyproject/
 
-    [tool.poetry]
-    name = "my_python_package"
+    [project]
+    name = "my-python-package"
     version = "0.1.0"
     description = "Science data processing library and applications for some instrument."
-    authors = [  # Alphabetical
-        "Jane Doe <jane.doe@example.org>",
-        "John Doe <john.doe@example.org>"
+    authors = [
+        {name = "Jane Doe", email = "jane.doe@example.org"},
+        {name = "John Doe", email = "john.doe@example.org"},
+    ]
+    readme = "README.md"
+    requires-python = ">=3.11"
+    # Dependency specification for core package
+    dependencies = [
+        "astropy>=6.0",
+        "h5py>=3.10",
+        "numpy>=1.26",
+        "spiceypy>=6.0",
+        "requests>=2.31",
+        "sqlalchemy>=2.0",
+        "cloudpathlib[s3]>=0.18",
     ]
 
-    # Configure private PyPI repo to download packages
-    [[tool.poetry.source]]
-    name = "lasp-pypi"  # This name will be used in the configuration to retrieve the proper credentials
-    url = "https://pypi.example.org/simple"  # URL of the private package index
-
-    # Dependency specification for core package
-    [tool.poetry.dependencies]
-    python = "^3.9"
-    astropy = "^4.2.1"
-    h5py = "^3.3.0"
-    numpy = "^1.21.0"
-    spiceypy = "^4.0.1"
-    lasp-packets = "1.2"
-    requests = "^2.26.0"
-    SQLAlchemy = "^1.4.27"
-    psycopg2 = "^2.9.2"
-    cloudpathlib = {extras = ["s3"], version = "^0.6.2"}
-
-    # Development dependencies
-    [tool.poetry.dev-dependencies]
-    pytest-cov = "^2.12.1"
-    pylint = "^2.9.3"
-    responses = "^0.14.0"
-    pytest-randomly = "^3.10.2"
-    moto = {extras = ["s3"], version = "^2.2.16"}
-
     # Script entrypoints to put in installed bin directory
-    [tool.poetry.scripts]
-    sdp = 'my_python_package.cli:main'
+    [project.scripts]
+    sdp = "my_python_package.cli:main"
 
-    # Poetry boilerplate
+    # Development dependencies, installed by `poetry install` but not by users of the package
+    [dependency-groups]
+    dev = [
+        "pytest-cov>=5.0",
+        "responses>=0.25",
+        "moto[s3]>=5.0",
+    ]
+
+    # Configure a private package index to download packages from
+    [[tool.poetry.source]]
+    name = "private-index"  # This name will be used in the configuration to retrieve the proper credentials
+    url = "https://pypi.example.org/simple"
+    priority = "supplemental"
+
     [build-system]
-    requires = ["poetry-core>=1.0.0"]
+    requires = ["poetry-core>=2.0.0,<3.0.0"]
     build-backend = "poetry.core.masonry.api"
   ```
 

@@ -37,6 +37,17 @@ html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
 
 
+# -- Link check (sphinx-build -b linkcheck) ----------------------------------
+# https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-the-linkcheck-builder
+
+linkcheck_timeout = 30
+linkcheck_retries = 2
+# Single-page apps whose anchors are routes, not elements in the served HTML
+linkcheck_anchors_ignore_for_url = [r'https://citation-file-format\.github\.io/.*']
+# Sites that refuse automated requests
+linkcheck_ignore = [r'https://www\.agu\.org/.*', r'https://www\.biorxiv\.org/.*']
+
+
 # Add the custom CSS file to the list of stylesheets
 def setup(app):
     app.add_css_file('css/custom.css')

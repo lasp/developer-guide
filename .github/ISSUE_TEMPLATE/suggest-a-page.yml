@@ -1,0 +1,44 @@
+name: Suggest a new page
+description: Propose a guide page on a topic the guide does not cover yet.
+title: "New page: <topic>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not include credentials, internal links or hostnames, or
+        Controlled Unclassified Information (CUI). The guide covers practice that applies across
+        LASP projects; material for one project belongs in that project's repository.
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who needs it and why
+      description: Who would read this page, and what it would let them do.
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Outline or draft
+      description: Headings, notes or a full draft in Markdown. A rough outline is enough.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public links the page would draw on or point to.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      description: Where the page would sit on the site, if you know.
+      options:
+        - Not sure
+        - Programming languages
+        - Data management
+        - Workflows
+        - Other

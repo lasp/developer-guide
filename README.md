@@ -3,18 +3,18 @@
 This repository contains the source code for the LASP developer guide. This README serves as a
 guide for those who wish to contribute. For more information about purpose, motivation, scope, and
 contents of the developer guide, see the developer guide homepage here:
-<http://lasp-developer-guide.readthedocs.io/>.
+<https://lasp-developer-guide.readthedocs.io/>.
 
 ## Contributing
 
 ### First-time setup
 
-After cloning the repo, run these two commands once:
+The build needs Python 3.11 or newer. After cloning the repo, run these commands once:
 
 ```bash
-pip install poetry pre-commit
-poetry install          # installs Sphinx and all doc dependencies
-pre-commit install      # wires up the git commit hooks
+pip install poetry
+poetry install                   # creates .venv/ with Sphinx, the doc dependencies and pre-commit
+poetry run pre-commit install    # wires up the git commit hooks
 ```
 
 `pre-commit install` is important — it runs a set of checks automatically every time you
@@ -53,7 +53,7 @@ The following checks run automatically on every `git commit`:
 | `check-merge-conflict` | Leftover `<<<<`/`>>>>` conflict markers |
 | `check-yaml` | Syntax errors in YAML files |
 | `check-case-conflict` | Filenames that differ only by case |
-| `markdownlint` | Heading hierarchy, line length, blank lines (auto-fixes where safe) |
+| `markdownlint` | Heading hierarchy, list style, blank lines (auto-fixes where safe) |
 | `rstcheck` | Broken toctree entries and RST directives |
 | `yamllint` | Style issues in workflow and config YAML |
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
@@ -92,8 +92,7 @@ This project uses Markdown for all documentation content.
 [This Markdown Guide](https://markdownguide.org) is a good resource. New contributors are also
 encouraged to look through existing documents for formatting examples.
 
-Line length is capped at **120 characters** (enforced by `markdownlint`). Code blocks and tables
-are exempt.
+There is no line-length limit: write prose naturally. Line breaks in Markdown source do not change the rendered page.
 
 ### Organization
 
@@ -138,7 +137,7 @@ git remote set-url origin git@github.com:<username>/developer-guide.git
 git remote add upstream git@github.com:lasp/developer-guide.git
 ```
 
-4. Run the first-time setup steps above (`poetry install`, `pre-commit install`)
+4. Run the first-time setup steps above (`poetry install`, `poetry run pre-commit install`)
 5. Create a branch: `git checkout -b <branch-name>`
 6. Make changes, commit (`git add <file>`, `git commit -m "<message>"`)
 7. Push: `git push origin <branch-name>`

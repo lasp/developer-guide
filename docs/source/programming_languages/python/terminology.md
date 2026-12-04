@@ -38,5 +38,3 @@ and over instead of simply making code changes in place.
 ## Useful Links
 
 Helpful links to additional resources on the topic
-
-Credit: Content taken from a Confluence guide written by Gavin Medley

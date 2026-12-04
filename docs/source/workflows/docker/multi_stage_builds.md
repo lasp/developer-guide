@@ -236,5 +236,3 @@ Here is what each piece of the service setting means:
 * **TIM** = Total Irradiance Monitor
 * **tty** = TeleTYpe (terminal)
 * **VM** = Virtual Machine
-
-*Credit: Content taken from a Confluence guide written by Maxine Hartnett*

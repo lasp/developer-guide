@@ -460,5 +460,3 @@ Here are some helpful resources:
 - [Poetry Documentation](https://python-poetry.org/docs/)
 - [Setuptools Documentation](https://setuptools.pypa.io/en/latest/)
 - [Building conda packages from scratch](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs.html)
-
-Credit: Content taken from a Confluence guide written by Gavin Medley

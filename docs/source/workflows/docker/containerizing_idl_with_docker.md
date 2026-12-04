@@ -438,5 +438,3 @@ docker container run -e DISPLAY=host.docker.internal:0 idlde_image
 * **OS** = Operating System
 * **VPN** = Virtual Private Network
 * **yum** = Yellowdog Updater, Modified
-
-*Credit: Content taken from a Confluence guide written by Steven Mueller*

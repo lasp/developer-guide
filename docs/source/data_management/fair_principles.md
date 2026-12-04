@@ -125,5 +125,3 @@ must be well-described to enable replication and/or combination in different set
 - **NASA** = National Aeronautics and Space Administration
 - **NIH** = National Institutes of Health
 - **NOAA** = National Oceanic and Atmospheric Administration
-
-Credit: Content taken from a Confluence guide written by Anne Wilson, and modified by Shawn Polson in 2019

@@ -38,6 +38,7 @@ source_suffix = {
 html_theme = 'pydata_sphinx_theme'
 html_title = 'LASP Developer Guide'
 html_static_path = ['_static']
+# The Edit on GitHub button already links to each page's source
 html_show_sourcelink = False
 
 # "Edit on GitHub" button on every page, opening the page's source on main
@@ -59,7 +60,7 @@ html_theme_options = {
     ],
     # Keep every page of the current section listed in the sidebar
     'show_nav_level': 2,
-    'navigation_with_keys': False,
+    # A search button rather than a search field keeps the header on one row
     'navbar_persistent': ['search-button'],
 }
 

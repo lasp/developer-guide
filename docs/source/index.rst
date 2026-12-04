@@ -47,7 +47,7 @@ tool's documentation for the rest.
       :link: how_to_write_docs
       :link-type: doc
 
-      How to write a page, and how to suggest or fix one.
+      How to write a page for this guide.
 
 Purpose
 -------

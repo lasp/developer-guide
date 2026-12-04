@@ -377,8 +377,8 @@ context where assumptions can be made about which exceptions are recoverable.
 
 Without guarantees about the integrity of a data, we frequently need a program to get as much out of the data as
 possible. In this example, we log each exception raised by parse_csv_record and keep reading, so that one run reports
-every bad record. Once the file is read, we raise if any record failed, so the caller decides whether a partial result
-is acceptable instead of receiving it silently.
+every bad record. Once the file is read, we raise if any record failed, so a file with bad records never passes as a
+complete result.
 
 **Resilient Data Processing:**
 

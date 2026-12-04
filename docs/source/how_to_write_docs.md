@@ -14,9 +14,8 @@ The main goals of our technical documentation are:
   to remove or correct inaccurate documentation. It is better to have no documentation than it is
   to have inaccurate documentation, so delete anything you see that is wrong.
 
-This documentation should be focused on internal team members, without worrying about external
-partners, but it should also be easy to read for even new team members who have very little context
-or background knowledge.
+This guide is public, so write for anyone who reads it, including new team members with very little
+context or background knowledge. Leave out internal links, hostnames, credentials and anything export controlled.
 
 ## Rules and Best Practices
 
@@ -55,8 +54,8 @@ Not every page neatly fits into these categories and they are not prescriptive.
 These are basic descriptions of the world as it is. This could describe relationships with external
 partners, background on the mission, documentation on the existing design of infrastructure. Resist
 the urge to make this too detailed - it shouldn't replace documentation of the code, but should
-instead act as an easy place to point people if they ask questions like - "what is the camera
-radiometry? What is it doing? When should it be used?"
+instead act as an easy place to point people if they ask questions like - "what does this processing
+step do? Why does it exist? When should it be used?"
 
 ### Flow diagrams
 

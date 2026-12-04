@@ -1,0 +1,35 @@
+name: Report a problem with a page
+description: Something on a page is wrong, out of date, broken or unclear.
+title: "Problem: <page title>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not include credentials, internal links or hostnames, or
+        Controlled Unclassified Information (CUI). For a small fix you can also edit the page's
+        source on GitHub and open a pull request from your browser.
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: The address of the page on the developer guide site.
+      placeholder: https://lasp-developer-guide.readthedocs.io/en/latest/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the text or describe the section, and say what is wrong with it.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: The text you would put there instead, if you know it.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public links that support the correction.

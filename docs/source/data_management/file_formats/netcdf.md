@@ -1,8 +1,5 @@
 # NetCDF
 
->**Warning**
-> This guide needs additional information
-
 NetCDF (Network Common Data Form), is a file format that stores scientific data in arrays. Array values may be accessed
 directly, without knowing how the data are stored, and metadata information may be stored with the data.
 

@@ -37,4 +37,5 @@ and over instead of simply making code changes in place.
 
 ## Useful Links
 
-Helpful links to additional resources on the topic
+- [Python Packaging User Guide glossary](https://packaging.python.org/en/latest/glossary/)
+- [Conda glossary](https://docs.conda.io/projects/conda/en/latest/glossary.html)

@@ -397,7 +397,7 @@ with open(file) as csv:
             logger.exception(csv_err)  # Logs exception, including stack trace
         new_line = csv.readline()
 if n_parsing_failures:
-    raise CsvRecordParsingError(
+    raise ValueError(
         f"{n_parsing_failures} records in {file} failed to parse ({n_parsed_records} parsed). See the log for each failure."
     )
 ```

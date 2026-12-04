@@ -16,8 +16,7 @@ No local setup is needed for a small change:
 * **Suggest a change without editing:** open an [issue](https://github.com/lasp/developer-guide/issues/new/choose) to
   report a problem or suggest a page.
 
-[pre-commit.ci](https://pre-commit.ci) runs the hooks on every pull request and commits the fixes it can make back to
-the pull request, so the hooks do not need to be installed for a browser edit.
+A browser edit needs no local hooks: pre-commit.ci runs them on the pull request.
 
 ### First-time setup
 

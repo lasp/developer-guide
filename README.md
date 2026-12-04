@@ -7,6 +7,18 @@ contents of the developer guide, see the developer guide homepage here:
 
 ## Contributing
 
+### Contributing from the browser
+
+No local setup is needed for a small change:
+
+* **Edit a page:** use the "Edit on GitHub" link on any page of the site. GitHub opens the source in its editor,
+  forks the repository for you if needed, and opens a pull request.
+* **Suggest a change without editing:** open an [issue](https://github.com/lasp/developer-guide/issues/new/choose) to
+  report a problem or suggest a page.
+
+[pre-commit.ci](https://pre-commit.ci) runs the hooks on every pull request and commits the fixes it can make back to
+the pull request, so the hooks do not need to be installed for a browser edit.
+
 ### First-time setup
 
 The build needs Python 3.11 or newer. After cloning the repo, run these commands once:

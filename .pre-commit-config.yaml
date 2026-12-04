@@ -57,7 +57,8 @@ repos:
     hooks:
       - id: rstcheck
         additional_dependencies: ['rstcheck-core', 'sphinx']
-        args: [--report-level=warning]
+        # grid and grid-item-card come from sphinx-design, which rstcheck does not load
+        args: [--report-level=warning, '--ignore-directives=grid,grid-item-card']
 
   # ---------------------------------------------------------------------------
   # YAML linting — catches style issues in workflow files and config

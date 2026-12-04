@@ -16,7 +16,7 @@ The process of publishing and citing datasets involves several key steps:
    landing page with comprehensive dataset information.
 4. **Maintain Metadata** - Keep DOI metadata accurate and up to date
 5. **Cite Datasets Properly** - Follow established data citation principles in publications. Reference
-   the [Force 11 Joint Declaration of Data Citation Principles](https://www.force11.org/datacitationprinciples) and
+   the [Force 11 Joint Declaration of Data Citation Principles](https://force11.org/info/joint-declaration-of-data-citation-principles-final/) and
    follow practices described in the [ESIP Dataset Citation Guidelines](https://doi.org/10.6084/m9.figshare.8441816).
 
 ## Publishing Options
@@ -81,7 +81,6 @@ to create DOIs and get advice on CU resources available to support publishing da
 
 6. **Adhere to Roles and Responsibilities**
     LASP (as a DataCite Client) must meet responsibilities outlined in:
-    - [DataCite Community Responsibility](https://support.datacite.org/docs/community-responsibility)
     - [Data Citation Roadmap for Scholarly Data Repositories](https://www.biorxiv.org/content/biorxiv/early/2017/10/09/097196.full.pdf)
 
 ![DataCite_Repository_Guidelines](../_static/repository_obligations_table.png)
@@ -90,8 +89,8 @@ to create DOIs and get advice on CU resources available to support publishing da
 
 - [CU Scholar](https://scholar.colorado.edu/about)
 - [CU Center for Research Data and Digital Scholarship (CRDDS)](https://www.colorado.edu/crdds/what-we-do/open-research-publishing)
-- [CU Peta Library](https://www.colorado.edu/petalibrary/)
-- [Force 11 Joint Declaration of Data Citation Principles](https://www.force11.org/datacitationprinciples)
+- [CU Peta Library](https://www.colorado.edu/rc/resources/petalibrary)
+- [Force 11 Joint Declaration of Data Citation Principles](https://force11.org/info/joint-declaration-of-data-citation-principles-final/)
 - [ESIP Dataset Citation Guidelines](https://doi.org/10.6084/m9.figshare.8441816)
 - [Zenodo DOI Citation Guide](https://doi.org/10.5281/zenodo.1451971)
 - [Data Citation Roadmap (Scholarly Repositories)](https://www.biorxiv.org/content/biorxiv/early/2017/10/09/097196.full.pdf)
@@ -100,7 +99,6 @@ to create DOIs and get advice on CU resources available to support publishing da
 - [DataCite](https://doi.datacite.org/)
 - [Field Descriptions for DOI Form](https://support.datacite.org/docs/field-descriptions-for-form)
 - [DataCite Metadata Quality](https://support.datacite.org/docs/metadata-quality)
-- [DataCite Community Responsibility](https://support.datacite.org/docs/community-responsibility)
 - [Intro to DataCite REST API](https://support.datacite.org/docs/api)
 - [Metadata Requirements](metadata.md)
 - [NASA EOSDIS DOI Guidelines](https://wiki.earthdata.nasa.gov/display/DOIsforEOSDIS)

@@ -50,7 +50,7 @@ access can pull the image and run the container themselves without needing acces
 ## Getting Started
 
 This section will outline some basic commands and use cases for Docker. First, you need to
-[install Docker](https://docs.docker.com/get-started/get-docker/) on your computer. Next, start by creating a
+[install Docker](https://docs.docker.com/get-docker/) on your computer. Next, start by creating a
 dockerfile. This example dockerfile will run an `alpine` image and install Python. Traditionally, dockerfiles are named
 `Dockerfile`, although you can append to that if needed (eg, `dev.Dockerfile`). The `docker build` command will look in
 the current directory for a file named `Dockerfile` by default, but you can specify a different file though command line
@@ -177,8 +177,7 @@ docker image prune
 
 * [Official Docker documentation](https://docs.docker.com/)
 * [Installing Docker engine](https://docs.docker.com/engine/install/)
-* [Installing Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/)
-* [Docker CLI cheatsheet](https://docs.docker.com/get-started/docker_cheatsheet.pdf)
+* [Installing Docker Desktop for Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
 
 ## Acronyms
 

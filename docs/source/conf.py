@@ -45,7 +45,12 @@ linkcheck_retries = 2
 # Single-page apps whose anchors are routes, not elements in the served HTML
 linkcheck_anchors_ignore_for_url = [r'https://citation-file-format\.github\.io/.*']
 # Sites that refuse automated requests
-linkcheck_ignore = [r'https://www\.agu\.org/.*', r'https://www\.biorxiv\.org/.*']
+linkcheck_ignore = [
+    r'https://www\.agu\.org/.*',
+    r'https://www\.biorxiv\.org/.*',
+    r'https://fedorarepository\.org/.*',
+    r'https://midas\.umich\.edu/.*',
+]
 
 
 # Add the custom CSS file to the list of stylesheets

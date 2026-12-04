@@ -69,7 +69,7 @@ The best practices for metadata storage include:
     - Simple but less machine-readable.
 
 Machine readability often depends on established metadata conventions, such as
-**Climate and Forecast (CF) conventions** used widely in atmospheric science ([More details here](https://www.unidata.ucar.edu/software/netcdf/workshops/most-recent/cf/index.html)).
+**Climate and Forecast (CF) conventions** used widely in atmospheric science ([More details here](https://cfconventions.org/)).
 
 ### LASP Metadata Repository
 
@@ -153,10 +153,10 @@ Provenance is often provided as descriptive prose, making machine-readable text 
 
 ## Useful Links
 
-- [CF Conventions for NetCDF](https://www.unidata.ucar.edu/software/netcdf/workshops/most-recent/cf/index.html)
+- [CF Conventions for NetCDF](https://cfconventions.org/)
 - [The Importance of Dataset Provenance for Science](https://eos.org/opinions/the-importance-of-data-set-provenance-for-science)
 - [NASA DOI Landing Page Requirements](https://wiki.earthdata.nasa.gov/display/DOIsforEOSDIS/DOI+Landing+Page)
-- [CU Scholar Metadata Requirements](https://scholar.colorado.edu/faq)
+- [CU Scholar](https://scholar.colorado.edu/about)
 
 ## Acronyms
 

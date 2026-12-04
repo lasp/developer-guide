@@ -37,16 +37,16 @@ Some resources that describe the path by which we arrived where we are:
 - [Poetry documentation (an optional build tool)][9]
 - [Flit documentation (an optional build tool)][10]
 
-[1]: https://packaging.python.org/tutorials/packaging-projects/
+[1]: https://packaging.python.org/en/latest/tutorials/packaging-projects/
 [2]: https://snarky.ca/what-the-heck-is-pyproject-toml/
 [3]: https://github.com/pypa/setuptools/issues/1688/
-[4]: https://www.python.org/dev/peps/pep-0508/
-[5]: https://www.python.org/dev/peps/pep-0518/
-[6]: https://www.python.org/dev/peps/pep-0621/
-[7]: https://www.python.org/dev/peps/pep-0631/
-[8]: https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html
+[4]: https://peps.python.org/pep-0508/
+[5]: https://peps.python.org/pep-0518/
+[6]: https://peps.python.org/pep-0621/
+[7]: https://peps.python.org/pep-0631/
+[8]: https://setuptools.pypa.io/en/latest/userguide/declarative_config.html
 [9]: https://python-poetry.org/
-[10]: https://flit.readthedocs.io/en/latest/
+[10]: https://flit.pypa.io/en/latest/
 
 ## Nomenclature
 
@@ -137,8 +137,8 @@ if __name__ == "__main__":
 This is the declarative successor to setup.py. All the same metadata that once existed in setup.py can now be placed
 here. This file also supersedes requirements.txt (see the install_requires keyword). Someday this is likely to be
 superseded by pyproject.toml. Documentation on format exists here:
-[https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html]
-(https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html)
+[https://setuptools.pypa.io/en/latest/userguide/declarative_config.html]
+(https://setuptools.pypa.io/en/latest/userguide/declarative_config.html)
 
 **An example file contents is below:**
 
@@ -228,7 +228,7 @@ This could be considered the legacy build tool for python projects but it is sti
 people are familiar with. It is so ubiquitous that it is one of only two packages that are installed by default in pip
 virtual environments (with the other being pip itself). Setuptools uses setup.py or setup.cfg (or both).
 
-Documentation: [https://setuptools.readthedocs.io/en/latest/](https://setuptools.readthedocs.io/en/latest/)
+Documentation: [https://setuptools.readthedocs.io/en/latest/](https://setuptools.pypa.io/en/latest/)
 
 ### Poetry
 
@@ -243,15 +243,15 @@ Documentation: [https://python-poetry.org/docs/](https://python-poetry.org/docs/
 
 Flit appears to be a lightweight tool that leverages pyproject.toml similar to Poetry.
 
-Documentation: [https://flit.readthedocs.io/en/latest/](https://flit.readthedocs.io/en/latest/)
+Documentation: [https://flit.pypa.io/en/latest/](https://flit.pypa.io/en/latest/)
 
 ## Distribution
 
 ### Generating Distribution Archives Using a Build Tool
 
 Tutorial on generating distribution
-archives: [https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives]
-(https://packaging.python.org/tutorials/packaging-projects/#generating-distribution-archives)
+archives: [https://packaging.python.org/en/latest/tutorials/packaging-projects/#generating-distribution-archives]
+(https://packaging.python.org/en/latest/tutorials/packaging-projects/#generating-distribution-archives)
 
 Depending on the build tool you choose, generating distribution archives will be managed differently. For the PyPA
 build tool, it may look like:
@@ -272,7 +272,7 @@ steps for uploading to it are documented internally; ask your team lead or on Sl
 ### Versioning
 
 Versioning can be managed in many ways as long as it is kept PEP
-440 ([https://www.python.org/dev/peps/pep-0440/](https://www.python.org/dev/peps/pep-0440/)). The
+440 ([https://peps.python.org/pep-0440/](https://peps.python.org/pep-0440/)). The
 suggested way is to use a library such as setuptools_scm, which introspects the local git repo and finds the latest tag
 from which to create a version identifier. During the build process, that version is injected into the metadata for the
 package and optionally also written to a version.py file so it remains accessible to the library internally.
@@ -288,9 +288,9 @@ The options for Python packaging and distribution that we often see used at LASP
 
 ### PyPI resources
 
-- [PyPI Help Page](https://pypi.org/help/)
+- [PyPI Help Page](https://docs.pypi.org/)
 - [Setting up a PyPI account](https://pypi.org/account/register/)
-- [Getting a PyPI access token](https://pypi.org/help/#apitoken)
+- [Getting a PyPI API token](https://packaging.python.org/en/latest/tutorials/packaging-projects/#uploading-the-distribution-archives)
 
 ### Built-In (`build` + `twine`)
 
@@ -442,7 +442,7 @@ poetry publish  # You will be prompted for your PyPI credentials if you don't pr
 
 ### How to install and use Conda
 
-https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs.html
+https://docs.conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs.html
 
 > Conda Develop:
 > There is a conda subcommand called `conda develop`, but it is not actively maintained. The maintainers of
@@ -459,4 +459,4 @@ Here are some helpful resources:
 - [Package Python Projects the Proper Way with Poetry](https://hackersandslackers.com/python-poetry-package-manager/)
 - [Poetry Documentation](https://python-poetry.org/docs/)
 - [Setuptools Documentation](https://setuptools.pypa.io/en/latest/)
-- [Building conda packages from scratch](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs.html)
+- [Building conda packages from scratch](https://docs.conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs.html)

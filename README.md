@@ -57,6 +57,7 @@ The following checks run automatically on every `git commit`:
 | `rstcheck` | Broken toctree entries and RST directives |
 | `yamllint` | Style issues in workflow and config YAML |
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
+| `no-internal-lasp-references` | Internal LASP hostnames and staff email addresses, which must not appear in this public guide |
 
 To run all hooks manually against every file:
 
@@ -80,6 +81,9 @@ Two automated checks run on every PR:
    browser — no login or download required.
 
 Both checks must pass before a PR can be merged.
+
+A separate **Link Check** workflow checks every external link once a week and can be run by hand from the
+Actions tab. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
 
 ### Markdown
 

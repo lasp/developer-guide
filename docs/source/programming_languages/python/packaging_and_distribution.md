@@ -145,11 +145,11 @@ superseded by pyproject.toml. Documentation on format exists here:
 ```python
 [metadata]
 name = lasp_datetime
-author = Gavin Medley, Brandon Stone
-author_email = Gavin.Medley@lasp.colorado.edu, Brandon.Stone@lasp.colorado.edu
+author = Jane Doe, John Doe
+author_email = jane.doe@example.org, john.doe@example.org
 license = Copyright 2018 Regents of the University of Colorado. All rights reserved.
 license_file = LICENSE.txt
-url = https://bitbucket.lasp.colorado.edu/projects/SDS/repos/py_datetime/browse
+url = https://github.com/example-org/lasp_datetime
 description = Python implementation of LASP's heritage idl_datetime library
 long_description = file: README.md
 long_description_content_type = text/markdown
@@ -266,12 +266,8 @@ python -m build
 
 ### Uploading Artifacts to LASP Package Index
 
-The LASP PyPI is hosted on our Nexus artifact repository,
-at [https://artifacts.pdmz.lasp.colorado.edu/#browse/browse:lasp-pypi]
-(https://artifacts.pdmz.lasp.colorado.edu/#browse/browse:lasp-pypi)
-
-Documentation on uploading python build artifacts to Nexus can be found
-here: [https://confluence.lasp.colorado.edu/x/WQ96Aw](https://confluence.lasp.colorado.edu/x/WQ96Aw)
+LASP hosts an internal Python package index for packages that cannot be published to PyPI. Its address and the
+steps for uploading to it are documented internally; ask your team lead or on Slack for the link.
 
 ### Versioning
 
@@ -332,7 +328,7 @@ setup(
     name='my_py_library',
     version='0.1.0',
     author='Jane Doe, John Doe, This is just a str',
-    author_email='jane.doe@lasp.colorado.edu',
+    author_email='jane.doe@example.org',
     description='Science data processing pipeline for the instrument',
     long_description=open('README.md', 'r').read(),  # Reads the readme file
     python_requires='>=3.8, <4',
@@ -396,14 +392,14 @@ poetry publish  # You will be prompted for your PyPI credentials if you don't pr
     version = "0.1.0"
     description = "Science data processing library and applications for some instrument."
     authors = [  # Alphabetical
-        "Jane Doe <jane.doe@lasp.colorado.edu>",
-        "John Doe <john.doe@lasp.colorado.edu>"
+        "Jane Doe <jane.doe@example.org>",
+        "John Doe <john.doe@example.org>"
     ]
 
     # Configure private PyPI repo to download packages
     [[tool.poetry.source]]
     name = "lasp-pypi"  # This name will be used in the configuration to retrieve the proper credentials
-    url = "https://artifacts.pdmz.lasp.colorado.edu/repository/lasp-pypi/simple"  # URL used to download your private packages
+    url = "https://pypi.example.org/simple"  # URL of the private package index
 
     # Dependency specification for core package
     [tool.poetry.dependencies]

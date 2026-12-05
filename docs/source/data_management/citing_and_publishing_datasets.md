@@ -51,7 +51,7 @@ accessed, and cited. For LASP-affiliated datasets, researchers can work with the
 to create DOIs and get advice on CU resources available to support publishing datasets.
 
 1. **Submit a Request**
-   - Researchers: File a Jira issue with type "DOI" in the [Data Management Jira project](https://jira.lasp.colorado.edu/projects/DATAMAN/).
+   - Researchers: Submit a DOI request to the LASP Data Management team through its internal ticket queue.
 
 2. **Prepare Required Metadata**
    - Work with the Data Management team to ensure proper metadata and landing page are available.
@@ -105,8 +105,6 @@ to create DOIs and get advice on CU resources available to support publishing da
 - [Metadata Requirements](metadata.md)
 - [NASA EOSDIS DOI Guidelines](https://wiki.earthdata.nasa.gov/display/DOIsforEOSDIS)
 - [Creating a DOI for Software](../workflows/open_source/citing_software.md)
-- [DOIs for SORCE Data Products](https://confluence.lasp.colorado.edu/pages/viewpage.action?pageId=21464459)
-  (Confluence)
 
 ## Acronyms
 

@@ -144,5 +144,5 @@ git remote add upstream git@github.com:lasp/developer-guide.git
 <!-- markdownlint-disable-next-line MD026 -->
 ## Questions?
 
-Any questions about this effort may be directed to the `#ds-best-practices-documentation` Slack
-channel.
+Questions about this effort can be asked on Slack or in a
+[GitHub issue](https://github.com/lasp/developer-guide/issues).

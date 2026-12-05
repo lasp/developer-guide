@@ -7,9 +7,9 @@ This guideline is intended to provide information for the use of generative AI t
 ## Overview
 
 CU's Office of Information Technology has released
-[guidelines and a list of approved tools](https://www.colorado.edu/information-technology/artificial-intelligence-cu-boulder)
+[guidelines and a list of approved tools](https://www.colorado.edu/ai/)
 for generative AI. LASP employees are required to abide by CU's guidelines if they intend to use Generative AI Tools
-for work related purposes. Please see the [list of approved tools](https://www.colorado.edu/information-technology/ai-cu-boulder/ai-tools-list).
+for work related purposes. Please see the [list of approved tools](https://www.colorado.edu/ai/ai-tools-list).
 If the tool you wish to use is not listed, the Resources & Guidance page has a link to contact OIT to request its
 review.
 

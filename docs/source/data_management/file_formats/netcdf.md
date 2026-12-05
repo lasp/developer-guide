@@ -119,4 +119,3 @@ There are two netCDF data models:
 
 * [NetCDF User's Guide](https://docs.unidata.ucar.edu/nug/current/)
 * [NetCDF ToolsUI](https://docs.unidata.ucar.edu/netcdf-java/current/userguide/toolsui_ref.html)
-* [NetCDF Workshop Materials](https://www.unidata.ucar.edu/software/netcdf/workshops/2011/index.html)

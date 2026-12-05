@@ -18,7 +18,7 @@ To avoid copyright concerns, it is recommended that:
 2. Any software used by LASP are licensed and used accordingly to protect against potential legal action from the owner
    of that intellectual property
 
-The following table is taken from [The Turing Way](https://the-turing-way.netlify.app/reproducible-research/licensing)
+The following table is taken from [The Turing Way](https://book.the-turing-way.org/reproducible-research/licensing/)
 and shows the different categories of licenses available and the types of licenses that support their respective
 requirements.
 
@@ -35,21 +35,21 @@ Some fairly common options:
 
 * [BSD-3](https://opensource.org/license/BSD-3-Clause) - Commonly used in the Python scientific community
 * [MIT](https://opensource.org/license/MIT) - Short and sweet, very similar to BSD-3
-* [Apache-2](https://opensource.org/license/apache-2-0) - Commonly used in the Java/Scala communities
+* [Apache-2](https://opensource.org/license/apache-2.0) - Commonly used in the Java/Scala communities
 
 Some examples from groups at LASP:
 
 * MIT: <https://github.com/SWxTREC/enlilviz>
 * Apache-2: <https://github.com/latis-data/latis3/>
 
-*NOTE: There is a NASA Open Source License: <https://opensource.gsfc.nasa.gov/nosa.php>; However, it DOES NOT satisfy
+*NOTE: There is a NASA Open Source License: <https://opensource.org/license/NASA-1.3>; However, it DOES NOT satisfy
 the Free Software Foundation’s definition of open source.*
 
 ### Data Licenses
 
 A creative commons license can be used to restrict who can use data and how they use it.
 
-Creative Commons: <https://creativecommons.org/choose/>
+Creative Commons: <https://creativecommons.org/chooser/>
 
 Data rights qualifiers
 
@@ -101,5 +101,5 @@ For Heliophysics data, please reference the
 * [Public license selector](https://ufal.github.io/public-license-selector/)
 * [Choose a license](https://choosealicense.com/)
 * [Open Source Initiative (OSI)](https://opensource.org/licenses)
-* [The Turing Way overview of licensing](https://the-turing-way.netlify.app/reproducible-research/licensing)
+* [The Turing Way overview of licensing](https://book.the-turing-way.org/reproducible-research/licensing/)
 * [Free and Open Source License Comparison chart](https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses)

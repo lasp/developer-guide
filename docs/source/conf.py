@@ -38,6 +38,7 @@ source_suffix = {
 html_theme = 'pydata_sphinx_theme'
 html_title = 'LASP Developer Guide'
 html_static_path = ['_static']
+html_favicon = '_static/lasp-seal.svg'
 # The Edit on GitHub button already links to each page's source
 html_show_sourcelink = False
 
@@ -50,7 +51,13 @@ html_context = {
 }
 html_theme_options = {
     'use_edit_page_button': True,
-    'logo': {'text': 'LASP Developer Guide'},
+    # LASP logos are used with LASP permission
+    'logo': {
+        'image_light': '_static/lasp-logo.svg',
+        'image_dark': '_static/lasp-logo-reverse.svg',
+        'alt_text': 'LASP',
+        'text': 'Developer Guide',
+    },
     'icon_links': [
         {
             'name': 'GitHub',

@@ -26,7 +26,9 @@ classifiers = [
 dependencies = [
     "myst-parser>=5.2,<6",
     "sphinx>=9.0,<10",
-    "sphinx-rtd-theme>=3.1,<4",
+    "pydata-sphinx-theme>=0.24,<0.25",
+    "sphinx-copybutton>=0.5.2,<0.6",
+    "sphinx-design>=0.8,<0.9",
 ]
 
 [dependency-groups]

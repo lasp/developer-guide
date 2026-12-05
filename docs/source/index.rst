@@ -1,5 +1,53 @@
-Welcome to the LASP Developer's Guide!
-======================================
+LASP Developer Guide
+====================
+
+Guidelines for software development at LASP: how we apply common practices in our own work, with links to each
+tool's documentation for the rest.
+
+.. grid:: 1 2 2 3
+   :gutter: 3
+
+   .. grid-item-card:: Python
+      :link: programming_languages/python/index
+      :link-type: doc
+
+      Best practices, packaging and distribution, and terminology.
+
+   .. grid-item-card:: Docker
+      :link: workflows/docker/index
+      :link-type: doc
+
+      From a first container to Compose, multi-stage builds, devcontainers and IDL.
+
+   .. grid-item-card:: Data management
+      :link: data_management/index
+      :link-type: doc
+
+      FAIR data, metadata, stewardship, DOIs and publishing datasets.
+
+   .. grid-item-card:: Open source
+      :link: workflows/open_source/index
+      :link-type: doc
+
+      The LASP GitHub organization, pull requests, codes of conduct and citing software.
+
+   .. grid-item-card:: Licensing
+      :link: licensing
+      :link-type: doc
+
+      Choosing a license for code and data.
+
+   .. grid-item-card:: Generative AI tools
+      :link: workflows/generative_ai_tools/index
+      :link-type: doc
+
+      Using generative AI tools within LASP and CU guidance.
+
+   .. grid-item-card:: Contribute
+      :link: how_to_write_docs
+      :link-type: doc
+
+      How to write a page for this guide.
 
 Purpose
 -------
@@ -24,10 +72,10 @@ across individuals and teams. We can collectively determine "how we work best" a
 version-controlled repository with access to the collaborative tools that GitHub provides.
 
 Through this guide, we seek to promote a culture of continuous improvement, where feedback is encouraged, and processes
-are regularly reviewed and updated to reflect evolving industry standards and emerging technologies - these are a living
+are regularly reviewed and updated to reflect evolving industry standards and emerging technologies - these are living
 documents!
 
-Another goal to provide an equal footing for all people, regardless of their background and skill levels. Having
+Another goal is to provide an equal footing for all people, regardless of their background and skill levels. Having
 accessible, well-documented guidelines available to all people associated with the lab is a way to ensure all employees
 (and students), regardless of background, have the same access to information. The lack of diversity within the fields
 represented in Data Systems can be accounted for, in part, by how accessible - or not - the fields are. Prohibitive
@@ -44,11 +92,8 @@ in a non-redundant way, and avoid re-writing what may already be well-documented
 describing a topic in detail, the developer guide attempts to answer the question -- *"How do I apply this concept in
 the context of my work in Data Systems?"*
 
-Contents
---------
-
 .. toctree::
-   :maxdepth: 1
+   :hidden:
 
    how_to_write_docs
    licensing

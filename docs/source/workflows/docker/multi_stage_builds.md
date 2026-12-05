@@ -6,7 +6,7 @@ This guide provides an overview and some examples of how to create a multi-stage
 user to split up build steps into different stages.
 
 This documentation was inspired by containerizing the Jenkins TIM test suite and providing
-multiple ways of running the tests -- both through Intellij, and locally, plut the ability to add additional ways of
+multiple ways of running the tests -- both through Intellij, and locally, plus the ability to add additional ways of
 testing if they came up. Additionally, there are a few complications with the ways that [Red Hat VMs run on the Mac M1
 chips](running_docker_with_m1) that was introduced in 2020. All of these requirements led the TIM developers to use
 something that allows for a lot of flexibility and simplification in one Dockerfile: multi-stage builds and a docker

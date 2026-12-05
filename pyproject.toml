@@ -7,13 +7,14 @@ name = "developer-guide"
 version = "1.0.0"
 description = "Guidelines for software developers at LASP"
 authors = [
-    {name = "Matthew Bourque", email = "Matthew.Bourque@lasp.colorado.edu>"},
-    {name = "Keira Brooks", email = "Keira.Brooks@lasp.colorado.edu>"},
+    {name = "Matthew Bourque", email = "Matthew.Bourque@lasp.colorado.edu"},
+    {name = "Keira Brooks", email = "Keira.Brooks@lasp.colorado.edu"},
     {name = "Luke Charbonneau", email = "Luke.Charbonneau@lasp.colorado.edu"},
     {name = "Matthew Maclay", email = "Matthew.Maclay@lasp.colorado.edu"},
-    {name = "Veronica Martinez", email = "Veronica.Martinez@lasp.colorado.edu>"},
-    {name = "Alex Ware", email = "Alex.Ware@lasp.colorado.edu>"}]
+    {name = "Veronica Martinez", email = "Veronica.Martinez@lasp.colorado.edu"},
+    {name = "Alex Ware", email = "Alex.Ware@lasp.colorado.edu"}]
 readme = "README.md"
+requires-python = ">=3.11,<4"
 license = "MIT"
 keywords = ["LASP", "Developer Guide", "Software"]
 classifiers = [
@@ -22,15 +23,17 @@ classifiers = [
     "Topic :: Scientific/Engineering",
 ]
 
+dependencies = [
+    "myst-parser>=5.2,<6",
+    "sphinx>=9.0,<10",
+    "sphinx-rtd-theme>=3.1,<4",
+]
+
+[dependency-groups]
+dev = ["pre-commit>=4.5.1,<5"]
+
 [tool.poetry]
 package-mode = false
-
-[tool.poetry.dependencies]
-myst-parser = "^3.0.1"
-python = ">=3.11,<4"
-sphinx = "^7.3.7"
-sphinx-rtd-theme = "^2.0.0"
-pre-commit = "^4.5.1"
 
 [project.urls]
 homepage = "https://github.com/lasp/"

@@ -16,9 +16,6 @@ release = '1.0.0'
 
 extensions = [
     'myst_parser',
-    'sphinx.ext.autodoc',
-    'sphinx.ext.napoleon',
-    'sphinx.ext.viewcode',
 ]
 
 # Generate heading anchors for H1–H3 so that #slug links in .md files resolve

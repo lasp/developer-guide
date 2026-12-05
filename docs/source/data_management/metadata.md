@@ -165,5 +165,3 @@ Provenance is often provided as descriptive prose, making machine-readable text 
 - **ISO** = International Organization for Standardization
 - **LEMR** = LASP Extended Metadata Repository
 - **SPASE** = Space Physics Archive Search and Extract
-
-Credit: Content taken from a Confluence guide written by Anne Wilson and Shawn Polson.

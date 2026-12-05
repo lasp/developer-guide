@@ -149,5 +149,3 @@ a DOI request through its internal ticket queue.
 - **DOI** = Digital Object Identifier
 - **IDF** = International DOI Foundation
 - **ORCID** = Open Researcher and Contributor ID
-
-Credit: Content taken from a Confluence guide written by Anne Wilson and Shawn Polson.

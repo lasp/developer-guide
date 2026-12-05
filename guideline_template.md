@@ -26,5 +26,3 @@ List of acronyms used in the guideline
 * **acronym1** = full name
 * **acronym2** = full name
 * **acronym3** = full name
-
-Credit: Content taken from a Confluence guide written by <add_name>

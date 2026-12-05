@@ -44,8 +44,7 @@ repos:
     rev: v0.23.3
     hooks:
       - id: markdownlint-cli2
-        # Pinned so the hook installs its own Node; its dependencies need a newer Node than many machines have
-        language_version: 24.15.0
+        # Runs on the system Node, which must be 22.22.2+ or 24.15+ for its dependencies to install
         # --fix auto-corrects issues with a safe mechanical fix.
         # Issues requiring human judgement are still reported as errors.
         args: [--fix, --config, .markdownlint.yaml]

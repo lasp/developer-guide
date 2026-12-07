@@ -122,5 +122,3 @@ List of acronyms used in the guideline
 - **LISIRD** = LASP Interactive Solar Irradiance Data Center
 - **MOU** = Memorandum of Understanding
 - **NetCDF** = Network Common Data Form
-
-Credit: Content taken from a Confluence guide written by Anne Wilson and Shawn Polson

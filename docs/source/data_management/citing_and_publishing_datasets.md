@@ -114,5 +114,3 @@ to create DOIs and get advice on CU resources available to support publishing da
 - **NASA** = National Aeronautics and Space Administration
 - **ORCID** = Open Researcher and Contributor ID
 - **ESIP** = Earth Science Information Partners
-
-Credit: Content adapted from Confluence guides written by Anne Wilson, Shawn Polson and Doug Lindholm.

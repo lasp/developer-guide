@@ -547,9 +547,3 @@ finally:
 ## Acronyms
 
 - **PEP** = Python Enhancement Proposals
-
----
-
-## Credit
-
-Content taken from a Confluence guide written by Gavin Medley

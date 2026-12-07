@@ -76,5 +76,3 @@ to your ITGC representatives.
 * [NASA JPL Guidance on Authorship and AI](https://jpl-nasa.libguides.com/blog/Authorship-and-AI-Tools)
 * [NASA FAQ on use of LLMs like ChatGPT](https://science.nasa.gov/researchers/sara/faqs/#faq-32)
 * [Using Generative AI for Scientific Research (a guide from the University of Michigan)](https://midas.umich.edu/generative-ai-user-guide/)
-
-*Credit: Content taken from a Confluence guide created by Chris Pankratz, and last updated by Alex Ware on Jan 09, 2025*

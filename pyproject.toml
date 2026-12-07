@@ -7,7 +7,6 @@ name = "developer-guide"
 version = "1.0.0"
 description = "Guidelines for software developers at LASP"
 authors = [
-    {name = "Matthew Bourque", email = "Matthew.Bourque@lasp.colorado.edu"},
     {name = "Keira Brooks", email = "Keira.Brooks@lasp.colorado.edu"},
     {name = "Luke Charbonneau", email = "Luke.Charbonneau@lasp.colorado.edu"},
     {name = "Matthew Maclay", email = "Matthew.Maclay@lasp.colorado.edu"},

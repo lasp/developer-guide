@@ -85,3 +85,21 @@ repos:
           # SORCE = Solar Radiation and Climate Experiment (NASA mission)
           # sav = IDL save file extension
           - --ignore-words-list=nd,ND,SORCE,sav
+
+  # ---------------------------------------------------------------------------
+  # Public-safe check: the guide is public, so no internal LASP host or staff
+  # email may be committed. Any subdomain of the LASP domain except www counts
+  # as internal; public LASP pages on the main domain pass.
+  # ---------------------------------------------------------------------------
+  - repo: local
+    hooks:
+      - id: no-internal-lasp-references
+        name: no internal LASP hostnames or emails
+        language: pygrep
+        entry: '(?i)\b(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)*\.lasp\.colorado\.edu|@lasp\.colorado\.edu'
+        exclude: ^(CODE_OF_CONDUCT\.md|pyproject\.toml|poetry\.lock)$
+      - id: strip-image-metadata
+        name: strip image metadata
+        language: python
+        entry: python scripts/strip_image_metadata.py
+        files: (?i)\.(png|jpe?g)$

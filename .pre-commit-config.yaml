@@ -98,3 +98,8 @@ repos:
         language: pygrep
         entry: '(?i)\b(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)*\.lasp\.colorado\.edu|@lasp\.colorado\.edu'
         exclude: ^(CODE_OF_CONDUCT\.md|pyproject\.toml|poetry\.lock)$
+      - id: strip-image-metadata
+        name: strip image metadata
+        language: python
+        entry: python scripts/strip_image_metadata.py
+        files: (?i)\.(png|jpe?g)$

@@ -8,7 +8,7 @@
 
 project = 'developer-guide'
 copyright = '2024, Regents of the University of Colorado'
-author = 'Matthew Bourque, Keira Brooks, Luke Charbonneau, Matthew Maclay, Veronica Martinez, Alex Ware'
+author = 'Keira Brooks, Luke Charbonneau, Matthew Maclay, Veronica Martinez, Alex Ware'
 release = '1.0.0'
 
 # -- General configuration ---------------------------------------------------

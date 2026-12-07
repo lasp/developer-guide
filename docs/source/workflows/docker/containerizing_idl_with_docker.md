@@ -346,9 +346,8 @@ tools, such as Ant, Gradle, various compilers, etc.
 
 ## Run a Containerized IDLDE and Export the Display to the Host Machine
 
-Also, see [Export Display from Docker Container - Proof of Concept Confluence
-page](https://confluence.lasp.colorado.edu/display/DS/Export+Display+from+Docker+Container+-+Proof+of+Concept) for a
-general discussion of exporting a display from a Docker container.
+Also, see [Export Display with Docker](export_display_with_docker.md) for a general discussion of exporting a display
+from a Docker container.
 
 The following steps are necessary to run a containerized IDLDE and export the display to the host machine:
 

@@ -51,7 +51,7 @@ In the event of any uncertainty or ambiguity regarding the use of these tools, L
 or assistance from their supervisors, contract officials, compliance officers, and/or CU OIT to mitigate potential
 risks and ensure adherence to all relevant guidelines, regulations, laws, and institutional policies.
 While LASP does not have an official organizational element defined to administer and support the use of Generative AI
-tools, questions can be posed to the #chatgpt Slack channel for general guidance. Feedback or questions can be provided
+tools, questions can be asked on Slack for general guidance. Feedback or questions can be provided
 to your ITGC representatives.
 
 ## Terminology
@@ -70,9 +70,9 @@ to your ITGC representatives.
 
 ## References
 
-* LASP Statement on the Use of Generative AI Tools 2023-05-16 (Confluence)
+* LASP Statement on the Use of Generative AI Tools 2023-05-16 (internal)
 * [CU Guidance on AI Tool Use](https://www.cu.edu/service-desk/how-guides/guidance-artificial-intelligence-tools-use)
-* NASA Guidance to All NASA Employees 2023-05-22 (Confluence)
+* NASA Guidance to All NASA Employees 2023-05-22 (internal)
 * [NASA JPL Guidance on Authorship and AI](https://jpl-nasa.libguides.com/blog/Authorship-and-AI-Tools)
 * [NASA FAQ on use of LLMs like ChatGPT](https://science.nasa.gov/researchers/sara/faqs/#faq-32)
 * [Using Generative AI for Scientific Research (a guide from the University of Michigan)](https://midas.umich.edu/generative-ai-user-guide/)

@@ -134,7 +134,7 @@ https://support.datacite.org/docs/datacite-doi-display-guidelines.
 There are internal and external options available for creating DOIs for various types of products
 including datasets, software, and presentations. If you're not
 sure where to start, reach out to the LASP Data Management team for guidance by submitting
-a Jira issue with type "DOI" in the [Data Management Jira project](https://jira.lasp.colorado.edu/projects/DATAMAN/).
+a DOI request through its internal ticket queue.
 
 ![Diagram of DOI creation and management options at LASP](../_static/doi_options.png)
 

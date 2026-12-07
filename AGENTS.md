@@ -54,10 +54,11 @@ poetry run pre-commit run --all-files  # run manually against every file
 Hooks enforce: trailing whitespace, end-of-file newlines, mixed line endings, YAML syntax/style,
 merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS credentials/private
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
-**yamllint**, and **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
-outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`).
+**yamllint**, **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
+outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`), and **strip-image-metadata** (removes EXIF, XMP
+and editor source from PNG and JPEG files).
 
-Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`)
+Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`, strip-image-metadata)
 modify files and exit non-zero — just `git add . && git commit` again after they run.
 
 ## Adding New Content

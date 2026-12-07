@@ -1,13 +1,11 @@
 # Python Packaging and Distribution
 
-> > **Warning:** More information is needed to complete this guideline.
-
 Examples of Python packaging and distribution options and how to use them.
 
 ## Purpose
 
-> **Warning** Need to add an explanation of how this guideline supports DS workflows, meets internal and external
-> policies, and aids in collaboration and our overall success
+A package that installs with one command can be reused, tested and cited by other teams. This guideline lists the
+packaging options LASP projects use and where to find each tool's own documentation.
 
 ## Python Packaging Background
 
@@ -294,7 +292,8 @@ The options for Python packaging and distribution that we often see used at LASP
 
 ### Built-In (`build` + `twine`)
 
-> **Warning**: Need to add introductory paragraph that summarizes Built-In
+The PyPA `build` and `twine` tools build and upload a package from a `pyproject.toml` with no other packaging tool.
+Any build backend, such as setuptools, can be named in `pyproject.toml`.
 
 #### How to use Built-In
 
@@ -437,8 +436,6 @@ poetry publish  # You will be prompted for your PyPI credentials if you don't pr
 <br/>
 
 ## Packaging for Conda (`conda install`)
-
-> **Warning**: Need a volunteer to expand on Conda
 
 ### How to install and use Conda
 

@@ -1,0 +1,27 @@
+name: Docs Preview Link
+
+# Comments the ReadTheDocs preview URL on each new PR. ReadTheDocs builds the
+# preview itself; this only saves finding it under the PR's checks.
+# pull_request_target runs this file from main and never checks out PR code.
+on:
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  comment:
+    name: Comment the preview link
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const pr = context.payload.pull_request.number;
+            const url = `https://laspdeveloper-guide--${pr}.org.readthedocs.build/en/${pr}/`;
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: pr,
+              body: `Docs preview: ${url}\n\nThe page is ready once the ReadTheDocs check passes.`,
+            });

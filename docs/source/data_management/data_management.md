@@ -101,9 +101,9 @@ To improve machine readability:
 - [CU PetaLibrary](https://www.colorado.edu/rc/resources/petalibrary)
 - [Dryad](https://datadryad.org/)
 - [Figshare](https://figshare.com/)
-- [AWS Glacier](https://aws.amazon.com/glacier/)
+- [AWS Glacier](https://aws.amazon.com/s3/storage-classes/glacier/)
 - [AWS S3](https://aws.amazon.com/s3/)
-- [Fedora](https://duraspace.org/fedora/)
+- [Fedora](https://fedorarepository.org/)
 - [Open Science Framework](https://osf.io/)
 - [Dataverse](https://dataverse.org/)
 

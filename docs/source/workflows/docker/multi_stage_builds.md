@@ -117,7 +117,7 @@ version: "3.9"
 ```
 
 If you wanted to tag this image, see the
-[Docker Compose build reference](https://docs.docker.com/reference/compose-file/build/#consistency-with-image)
+[Docker Compose build reference](https://docs.docker.com/reference/compose-file/build/)
 for more info.
 
 With this docker compose file, you can build and run the Dockerfile with the following command:

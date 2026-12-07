@@ -11,7 +11,7 @@ This chip, called the M1 chip, replaced the Intel x86 architecture of previous M
 designed at Apple. This allowed Apple to move away from Intel chips and start producing their own. Unfortunately, this
 new style of chip introduces plenty of incompatibility problems, since it's based on an ARM architecture, whereas most
 computers are still on x86. ARM is still primarily used in mobile devices. It is generally possible to run x86 programs
-on ARM, but [performance takes a hit](https://www.toptal.com/apple/apple-m1-processor-compatibility-overview).
+on ARM, but [performance takes a hit](https://www.toptal.com/developers/ios/apple-m1-processor-compatibility-overview).
 
 Unfortunately, Docker is one program that depends heavily on the underlying architecture. Most software is going to or
 has already added support for M1 chips, since Apple is such a large portion of the market, but there will be growing
@@ -20,12 +20,12 @@ pains, since this is a pretty big departure from existing chips.
 This guide will cover some of the issues that may come up when running Docker on an M1 chip computer. At the time of
 writing, they all have various workarounds, but may have performance costs.
 
-Here are some of the [known issues surrounding running Docker on M1
-Macs](https://docs.docker.com/desktop/install/mac-install/#known-issues).
+Here are some of the [known issues with Docker
+Desktop](https://docs.docker.com/desktop/troubleshoot-and-support/troubleshoot/topics/), including on Apple silicon.
 
 ## Running RHEL 7 on Docker
 
-Red Hat has some [compatibility issues](https://access.redhat.com/discussions/5966451) with the M1 chip no matter the
+Red Hat has some compatibility issues with the M1 chip no matter the
 method used for virtualization. This is because (according to the RHEL discussion boards) Red Hat is built for a default
 page size of 64k, while the M1 CPU page size is 16k. One way to fix this is to rebuild for a different page size.
 

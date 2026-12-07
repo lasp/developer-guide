@@ -346,9 +346,9 @@ And you will need some Flyway migration scripts to build up your DB schema howev
 
 * [Official Docker documentation](https://docs.docker.com/)
 * [Docker compose documentation](https://docs.docker.com/compose/)
-* [Dockerfile reference](https://docs.docker.com/engine/reference/builder/)
-* [Multi Stage Builds documentation](https://docs.docker.com/develop/develop-images/multistage-build/)
-* [Docker compose networking documentation](https://docs.docker.com/compose/networking/)
+* [Dockerfile reference](https://docs.docker.com/reference/dockerfile/)
+* [Multi Stage Builds documentation](https://docs.docker.com/build/building/multi-stage/)
+* [Docker compose networking documentation](https://docs.docker.com/compose/how-tos/networking/)
 * [Docker Compose and Multi-stage Builds](multi_stage_builds)
 
 ## Acronyms

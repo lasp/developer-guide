@@ -79,7 +79,7 @@ on a case-by-case basis.
   can help track these updates and ensure proper attribution. Another option is to list a group or organization
   as the author (i.e.  `<project name>` Developers) and recognize individual contributors via the all-contributors bot.
   The [icepyx software](https://icepyx.readthedocs.io/en/development/contributing/attribution_link.html) provides a
-  good example of this second approach, which follows guidance from the [Turing Way](https://the-turing-way.netlify.app/communication/aa/aa-equitable)
+  good example of this second approach, which follows guidance from the [Turing Way](https://book.the-turing-way.org/communication/aa/aa-equitable/)
   project.
 
 ## Acronyms

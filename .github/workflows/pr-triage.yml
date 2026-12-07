@@ -4,8 +4,9 @@ name: PR Triage
 # Covers two cases:
 #   - PR opened directly as ready for review (opened, reopened)
 #   - Draft PR converted to ready for review (ready_for_review)
+# PRs from forks get a read-only token, so they are skipped; request review on those by hand.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, ready_for_review]
 
 permissions:
@@ -16,7 +17,9 @@ jobs:
   triage:
     name: Request review from triage team
     # Skip draft PRs — only run when the PR is actually ready for review
-    if: github.event.pull_request.draft == false
+    if: >-
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
 
     steps:

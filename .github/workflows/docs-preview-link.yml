@@ -2,9 +2,9 @@ name: Docs Preview Link
 
 # Comments the ReadTheDocs preview URL on each new PR. ReadTheDocs builds the
 # preview itself; this only saves finding it under the PR's checks.
-# pull_request_target runs this file from main and never checks out PR code.
+# PRs from forks get a read-only token and cannot be commented on, so they are skipped.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened]
 
 permissions:
@@ -13,6 +13,7 @@ permissions:
 jobs:
   comment:
     name: Comment the preview link
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v9

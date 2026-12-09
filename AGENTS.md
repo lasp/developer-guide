@@ -96,6 +96,8 @@ Every guideline page should have these sections (in order):
 - `docs.yml` runs the strict Sphinx build on every PR.
 - pre-commit.ci runs the hooks on every PR and commits the fixes it can make.
 - `links.yml` runs Sphinx's link checker weekly and on demand, and opens or updates an issue listing broken links.
+- `links-pr.yml` runs it on PRs that change pages, lists broken links on those pages in the job summary, and fails
+  when there are any. Broken links on pages the PR doesn't change never fail it.
 - ReadTheDocs builds a preview for each PR and publishes `main`; no manual deployment step exists.
 
 ## Public-safe rule

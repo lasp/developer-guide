@@ -88,7 +88,9 @@ These automated checks run on every PR:
 All checks must pass before a PR can be merged.
 
 A separate **Link Check** workflow checks every external link once a week and can be run by hand from the
-Actions tab. When it finds broken links, it opens an issue listing them, or updates the one already open. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
+Actions tab. When it finds broken links, it opens an issue listing them, or updates the one already open. On a PR
+that changes pages, **Link Check (PR)** lists any broken links on those pages in its job summary and fails until
+they are fixed; broken links on other pages don't fail it. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
 
 ### Markdown
 

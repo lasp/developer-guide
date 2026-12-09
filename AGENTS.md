@@ -99,7 +99,8 @@ Every guideline page should have these sections (in order):
 
 ## Reviewing
 
-`REVIEW.md` lists what a reviewer checks, beyond what the automated checks cover.
+The review criteria are in `.github/instructions/review.instructions.md`, which Copilot code review reads;
+`REVIEW.md` summarizes them for people.
 
 ## Public-safe rule
 

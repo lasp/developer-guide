@@ -97,6 +97,10 @@ Every guideline page should have these sections (in order):
 - `links.yml` runs Sphinx's link checker weekly and on demand.
 - ReadTheDocs builds a preview for each PR and publishes `main`; no manual deployment step exists.
 
+## Reviewing
+
+`REVIEW.md` lists what a reviewer checks, beyond what the automated checks cover.
+
 ## Public-safe rule
 
 The guide is public. Never add internal hostnames, links to internal tools, credentials, staff contact details,

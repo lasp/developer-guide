@@ -56,7 +56,8 @@ merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS cre
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
 **yamllint**, **public-safe** (`scripts/check_public_safe.py`: no LASP subdomain other than `www`, no staff email outside
 `CODE_OF_CONDUCT.md` and `pyproject.toml`, and no Jira or Confluence link on any host; public sites are allowed by
-host in the script, and its cases are in `tests/`), and **strip-image-metadata** (removes EXIF, XMP
+host in the script, and its cases are in `tests/`), **python-blocks-parse** (every ```` ```python ```` block in a `.md` file parses), and
+**strip-image-metadata** (removes EXIF, XMP
 and editor source from PNG and JPEG files).
 
 Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`, strip-image-metadata)

@@ -98,6 +98,20 @@ repos:
         language: pygrep
         entry: '(?i)\b(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)*\.lasp\.colorado\.edu|@lasp\.colorado\.edu'
         exclude: ^(CODE_OF_CONDUCT\.md|pyproject\.toml|poetry\.lock)$
+      # Jira and Confluence links on any host, by their URL paths, so an internal tracker or wiki is caught
+      # without naming its host. Public wikis that use these paths are listed in the lookahead.
+      - id: no-tracker-or-wiki-links
+        name: no Jira or Confluence links
+        language: pygrep
+        entry: '(?i)https?://(?!wiki\.earthdata\.nasa\.gov/)[^\s)>\]"'']*/(browse/[a-z][a-z0-9]+-[0-9]+|display/|wiki/spaces/)'
+        exclude: ^(poetry\.lock|tests/test_public_safe_hooks\.py)$
+      - id: test-public-safe-hooks
+        name: test the public-safe hook patterns
+        language: python
+        additional_dependencies: [pyyaml]
+        entry: python -m unittest discover -s tests
+        files: ^(\.pre-commit-config\.yaml|tests/.*)$
+        pass_filenames: false
       - id: strip-image-metadata
         name: strip image metadata
         language: python

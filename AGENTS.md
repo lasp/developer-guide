@@ -55,7 +55,8 @@ Hooks enforce: trailing whitespace, end-of-file newlines, mixed line endings, YA
 merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS credentials/private
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
 **yamllint**, **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
-outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`), and **strip-image-metadata** (removes EXIF, XMP
+outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`), **no-tracker-or-wiki-links** (Jira and Confluence
+URL paths on any host, apart from the public wikis listed in the hook; its cases are in `tests/`), and **strip-image-metadata** (removes EXIF, XMP
 and editor source from PNG and JPEG files).
 
 Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`, strip-image-metadata)

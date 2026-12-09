@@ -58,6 +58,8 @@ The following checks run automatically on every `git commit`:
 | `yamllint` | Style issues in workflow and config YAML |
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
 | `no-internal-lasp-references` | Internal LASP hostnames and staff email addresses, which must not appear in this public guide |
+| `no-tracker-or-wiki-links` | Jira and Confluence links on any host, found by their URL paths; public wikis are listed in the hook |
+| `test-public-safe-hooks` | Runs `tests/` when the hook patterns or their tests change |
 | `strip-image-metadata` | Hidden metadata in PNG and JPEG files (EXIF, XMP, editor source such as draw.io diagrams); strips it and fails so you can stage the result |
 
 To run all hooks manually against every file:

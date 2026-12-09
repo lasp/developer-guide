@@ -705,6 +705,21 @@ websockets = ">=11"
 test = ["httpx", "pytest (>=6)"]
 
 [[package]]
+name = "sphinx-llms-txt"
+version = "0.8.0"
+description = "llms-full.txt generator for Sphinx"
+optional = false
+python-versions = "*"
+groups = ["main"]
+files = [
+    {file = "sphinx_llms_txt-0.8.0-py3-none-any.whl", hash = "sha256:ee07d88231712e9b39f15106be39033ba5e429b0aaaaf1a22b1816a104de9713"},
+    {file = "sphinx_llms_txt-0.8.0.tar.gz", hash = "sha256:566abb74806e4f97d7d2648a16f94c87ab8847bbdff9f769ed89a9d993fcdadd"},
+]
+
+[package.dependencies]
+sphinx = "*"
+
+[[package]]
 name = "sphinx-rtd-theme"
 version = "3.1.0"
 description = "Read the Docs theme for Sphinx"
@@ -1140,4 +1155,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4"
-content-hash = "271ce0343545e5ca2e12620bd82b91d3c2e5e118f54408c1cc357eebe94271a9"
+content-hash = "55c2252be392ca5334f61813682c2217055e98121b707092983029cc32dd7b58"

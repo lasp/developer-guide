@@ -16,10 +16,15 @@ release = '1.0.0'
 
 extensions = [
     'myst_parser',
+    'sphinx_llms_txt',
 ]
 
 # Generate heading anchors for H1–H3 so that #slug links in .md files resolve
 myst_heading_anchors = 3
+
+# llms.txt lists every page and llms-full.txt holds them all, for readers and tools that prefer plain text.
+# Links are relative to llms.txt, so they resolve on Read the Docs, in PR previews and in a local build.
+llms_txt_uri_template = '_sources/{docname}{suffix}{sourcelink_suffix}'
 
 templates_path = ['_templates']
 exclude_patterns = []

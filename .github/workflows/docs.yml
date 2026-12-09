@@ -4,8 +4,7 @@ name: Docs Build
 # warnings before merge. Runs in ~2 min.
 #
 # The live browsable preview is handled by ReadTheDocs, which posts its own
-# status check ("docs/readthedocs.com") with a direct URL when a PR build
-# completes. Enable it once in the RTD dashboard:
+# check with a direct URL when a PR build completes. Enable it once in the RTD dashboard:
 #   Admin → Advanced Settings → "Build pull requests for this project" ✓
 on:
   pull_request:

@@ -2,10 +2,15 @@ name: Link Check
 
 # Checks every external link in the guide once a week. Kept off pull requests
 # because a slow or rate-limiting site would fail unrelated changes.
+# A failed run opens an issue listing the broken links, or updates the one already open.
 on:
   schedule:
     - cron: '0 14 * * 1'
   workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
 
 jobs:
   linkcheck:
@@ -28,3 +33,31 @@ jobs:
 
       - name: Check links
         run: poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck
+
+      - name: Open or update the broken-links issue
+        if: failure()
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const fs = require('fs');
+            const title = 'Weekly link check found broken links';
+            const output = 'docs/source/build/linkcheck/output.txt';
+            const broken = fs.existsSync(output)
+              ? fs.readFileSync(output, 'utf8').split('\n').filter((line) => line.includes('[broken]'))
+              : [];
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const list = broken.length
+              ? ['```', ...broken, '```'].join('\n')
+              : 'The run failed before listing links; see the run log.';
+            const body = `The [link check run](${run}) found ${broken.length} broken link(s).\n\n${list}`;
+            const open = await github.paginate(github.rest.issues.listForRepo, {
+              ...context.repo,
+              state: 'open',
+              creator: 'github-actions[bot]',
+            });
+            const existing = open.find((issue) => !issue.pull_request && issue.title === title);
+            if (existing) {
+              await github.rest.issues.update({ ...context.repo, issue_number: existing.number, body });
+            } else {
+              await github.rest.issues.create({ ...context.repo, title, body });
+            }

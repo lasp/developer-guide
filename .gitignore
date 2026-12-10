@@ -5,3 +5,4 @@ docs/source/build
 docs/build
 .venv/
 .review/
+__pycache__/

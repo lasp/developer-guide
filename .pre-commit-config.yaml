@@ -87,17 +87,24 @@ repos:
           - --ignore-words-list=nd,ND,SORCE,sav
 
   # ---------------------------------------------------------------------------
-  # Public-safe check: the guide is public, so no internal LASP host or staff
-  # email may be committed. Any subdomain of the LASP domain except www counts
-  # as internal; public LASP pages on the main domain pass.
+  # Public-safe check: the guide is public, so no internal LASP host, staff
+  # email, or Jira or Confluence link may be committed. The script matches by
+  # pattern and names no internal host; on a finding it prints how to fix it.
   # ---------------------------------------------------------------------------
   - repo: local
     hooks:
-      - id: no-internal-lasp-references
-        name: no internal LASP hostnames or emails
-        language: pygrep
-        entry: '(?i)\b(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)*\.lasp\.colorado\.edu|@lasp\.colorado\.edu'
-        exclude: ^(CODE_OF_CONDUCT\.md|pyproject\.toml|poetry\.lock)$
+      - id: public-safe
+        name: no internal hosts, staff emails or tracker links
+        language: python
+        entry: python scripts/check_public_safe.py
+        types: [text]
+        exclude: ^(poetry\.lock|tests/test_public_safe_hooks\.py)$
+      - id: test-public-safe
+        name: test the public-safe check
+        language: python
+        entry: python -m unittest discover -s tests
+        files: ^(scripts/check_public_safe\.py|tests/.*)$
+        pass_filenames: false
       - id: strip-image-metadata
         name: strip image metadata
         language: python

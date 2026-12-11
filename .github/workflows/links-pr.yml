@@ -1,0 +1,72 @@
+name: Link Check (PR)
+
+# Checks links on pull requests that change pages, lists the broken ones on
+# the changed pages in the job summary, and fails when there are any. Broken
+# links on other pages don't fail it, so a slow or rate-limiting site can't fail
+# an unrelated change; the weekly Link Check workflow covers the whole guide.
+on:
+  pull_request:
+    paths: ['docs/source/**']
+
+permissions:
+  contents: read
+
+jobs:
+  linkcheck:
+    name: Check links on changed pages
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Install Poetry
+        run: python -m pip install poetry
+
+      - name: Install dependencies
+        run: poetry install
+
+      # Sphinx fails on a broken link anywhere in the guide; the next step
+      # decides the result from the changed pages only.
+      - name: Check links
+        continue-on-error: true
+        run: poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck
+
+      - name: Fail on broken links on changed pages
+        shell: bash
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          output=docs/source/build/linkcheck/output.txt
+          changed=$(git diff --name-only "origin/$BASE_REF...HEAD" -- docs/source | sed 's#^docs/source/##')
+          broken=""
+          if [ -f "$output" ]; then
+            # Keep [broken] lines whose page, the text before the first colon, is one this PR changes
+            broken=$(awk 'NR == FNR { changed[$0]; next }
+              /\[broken\]/ { split($0, part, ":"); if (part[1] in changed) print }' \
+              <(printf '%s\n' "$changed") "$output")
+          fi
+          {
+            echo "## Links on changed pages"
+            echo ""
+            if [ ! -f "$output" ]; then
+              echo "The link check did not finish; see the step log."
+            elif [ -z "$broken" ]; then
+              echo "No broken links on the pages this PR changes."
+            else
+              echo "Broken links on the pages this PR changes:"
+              echo ""
+              echo '```'
+              echo "$broken"
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ ! -f "$output" ] || [ -n "$broken" ]; then
+            exit 1
+          fi

@@ -57,8 +57,10 @@ poetry run pre-commit run --all-files  # run manually against every file
 Hooks enforce: trailing whitespace, end-of-file newlines, mixed line endings, YAML syntax/style,
 merge-conflict markers, case-conflict filenames, large files (>1 MB), no AWS credentials/private
 keys, no direct commits to `main`, **codespell** (`.md`/`.rst`/`.yml`), **markdownlint**, **rstcheck**,
-**yamllint**, **no-internal-lasp-references** (no LASP subdomain other than `www` and no staff email,
-outside `CODE_OF_CONDUCT.md`, `pyproject.toml` and `poetry.lock`), and **strip-image-metadata** (removes EXIF, XMP
+**yamllint**, **public-safe** (`scripts/check_public_safe.py`: no LASP subdomain other than `www`, no staff email outside
+`CODE_OF_CONDUCT.md` and `pyproject.toml`, and no Jira or Confluence link on any host; public sites are allowed by
+host in the script, and its cases are in `tests/`), **python-blocks-parse** (every ```` ```python ```` block in a `.md` file parses), and
+**strip-image-metadata** (removes EXIF, XMP
 and editor source from PNG and JPEG files).
 
 Auto-fixing hooks (trailing whitespace, newlines, markdownlint `--fix`, codespell `--write-changes`, strip-image-metadata)
@@ -97,7 +99,7 @@ Every guideline page should have these sections (in order):
 
 - `docs.yml` runs the strict Sphinx build on every PR.
 - pre-commit.ci runs the hooks on every PR and commits the fixes it can make.
-- `links.yml` runs Sphinx's link checker weekly and on demand.
+- `links.yml` runs Sphinx's link checker weekly and on demand, and opens or updates an issue listing broken links.
 - ReadTheDocs builds a preview for each PR and publishes `main`; no manual deployment step exists.
 
 ## Public-safe rule

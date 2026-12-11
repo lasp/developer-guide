@@ -66,7 +66,9 @@ The following checks run automatically on every `git commit`:
 | `rstcheck` | Broken toctree entries and RST directives |
 | `yamllint` | Style issues in workflow and config YAML |
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
-| `no-internal-lasp-references` | Internal LASP hostnames and staff email addresses, which must not appear in this public guide |
+| `public-safe` | Internal LASP hosts, staff emails, and Jira or Confluence links on any host, which must not appear in this public guide. On a finding it prints how to fix it, including how to allow a public site |
+| `test-public-safe` | Runs `tests/` when the public-safe script or its tests change |
+| `python-blocks-parse` | Python code blocks in Markdown that would not run because they don't parse; prints the file and line |
 | `strip-image-metadata` | Hidden metadata in PNG and JPEG files (EXIF, XMP, editor source such as draw.io diagrams); strips it and fails so you can stage the result |
 
 To run all hooks manually against every file:
@@ -96,7 +98,7 @@ These automated checks run on every PR:
 All checks must pass before a PR can be merged.
 
 A separate **Link Check** workflow checks every external link once a week and can be run by hand from the
-Actions tab. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
+Actions tab. When it finds broken links, it opens an issue listing them, or updates the one already open. To check links locally, run `poetry run sphinx-build -b linkcheck docs/source docs/source/build/linkcheck`.
 
 ### Markdown
 

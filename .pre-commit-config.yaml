@@ -105,6 +105,11 @@ repos:
         entry: python -m unittest discover -s tests
         files: ^(scripts/check_public_safe\.py|tests/.*)$
         pass_filenames: false
+      - id: python-blocks-parse
+        name: python code blocks parse
+        language: python
+        entry: python scripts/check_python_blocks.py
+        files: \.md$
       - id: strip-image-metadata
         name: strip image metadata
         language: python

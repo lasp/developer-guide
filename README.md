@@ -59,6 +59,7 @@ The following checks run automatically on every `git commit`:
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
 | `public-safe` | Internal LASP hosts, staff emails, and Jira or Confluence links on any host, which must not appear in this public guide. On a finding it prints how to fix it, including how to allow a public site |
 | `test-public-safe` | Runs `tests/` when the public-safe script or its tests change |
+| `python-blocks-parse` | Python code blocks in Markdown that would not run because they don't parse; prints the file and line |
 | `strip-image-metadata` | Hidden metadata in PNG and JPEG files (EXIF, XMP, editor source such as draw.io diagrams); strips it and fails so you can stage the result |
 
 To run all hooks manually against every file:

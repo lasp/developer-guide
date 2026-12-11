@@ -74,7 +74,6 @@ The following checks run automatically on every `git commit`:
 | `check-yaml` | Syntax errors in YAML files |
 | `check-case-conflict` | Filenames that differ only by case |
 | `markdownlint` | Heading hierarchy, list style, blank lines (auto-fixes where safe) |
-| `rstcheck` | Broken toctree entries and RST directives |
 | `yamllint` | Style issues in workflow and config YAML |
 | `codespell` | Spelling mistakes in `.md`, `.rst`, `.yml` (auto-fixes unambiguous ones) |
 | `public-safe` | Internal LASP hosts, staff emails, and Jira or Confluence links on any host, which must not appear in this public guide. On a finding it prints how to fix it, including how to allow a public site |
@@ -126,8 +125,8 @@ There is no line-length limit: write prose naturally. Line breaks in Markdown so
 Documents are organized by topic under `docs/source/`. If it is not clear where to place a new
 document, open a GitHub issue so the group can discuss it.
 
-Use `guideline_template.md` as the starting point for any new guideline page, and register the
-new file in the nearest `index.rst` toctree.
+Use `guideline_template.md` as the starting point for any new guideline page, and add the
+new file to its section page (the `index.md` in that directory): an entry in its list, with one line saying what it covers, and in its toctree.
 
 ### Consistency in formatting, language, and tone
 

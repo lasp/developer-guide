@@ -52,7 +52,7 @@ The guide is public, and the hooks catch only some of what can't be published.
 ### Easy to find
 
 - A new guideline page starts from `guideline_template.md` and keeps its sections.
-- The page sits in the section that fits its topic, with an entry in that section's toctree.
+- The page sits in the section that fits its topic, listed with a one-line description and a toctree entry on that section's `index.md`.
 - The title says what the page covers. A new top-level section or a catch-all page needs an issue discussing it first.
 
 ### Clear

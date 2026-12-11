@@ -10,6 +10,8 @@ Published at <https://lasp-developer-guide.readthedocs.io/> via ReadTheDocs on e
 - **Content files**: Markdown (`.md`) under `docs/source/` — this is where all guideline prose lives.
 - **Structure files**: reStructuredText (`.rst`) `index.rst` files in each directory — used exclusively for `toctree` directives to wire sections together. Do not put prose in `.rst` files.
 - **Build output**: `docs/source/build/` (gitignored, not committed).
+- **Plain-text copies**: each build also writes `llms.txt` (a list of every page) and `llms-full.txt` (every page in
+  one file), and serves each page's Markdown source under `_sources/` (`sphinx-llms-txt`).
 - **Sphinx config**: `docs/source/conf.py` — uses `myst_parser` so `.md` and `.rst` are both valid sources.
 
 ### Content Sections (in `docs/source/`)

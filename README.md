@@ -7,6 +7,17 @@ contents of the developer guide, see the developer guide homepage here:
 
 ## Contributing
 
+### Contributing from the browser
+
+No local setup is needed for a small change:
+
+* **Edit a page:** use the "Edit on GitHub" link on any page of the site. GitHub opens the source in its editor,
+  forks the repository for you if needed, and opens a pull request.
+* **Suggest a change without editing:** open an [issue](https://github.com/lasp/developer-guide/issues/new/choose) to
+  report a problem or suggest a page.
+
+A browser edit needs no local hooks: pre-commit.ci runs them on the pull request.
+
 ### First-time setup
 
 The build needs Python 3.11 or newer. The markdownlint hook runs on your system Node, which must be 22.22.2+ or 24.15+.

@@ -6,7 +6,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'developer-guide'
+project = 'LASP Developer Guide'
 copyright = '2024, Regents of the University of Colorado'
 author = 'Keira Brooks, Luke Charbonneau, Matthew Maclay, Veronica Martinez, Alex Ware'
 release = '1.0.0'
@@ -16,6 +16,7 @@ release = '1.0.0'
 
 extensions = [
     'myst_parser',
+    'sphinx_copybutton',
     'sphinx_llms_txt',
 ]
 
@@ -27,12 +28,12 @@ myst_heading_anchors = 3
 llms_txt_uri_template = '_sources/{docname}{suffix}{sourcelink_suffix}'
 
 templates_path = ['_templates']
-exclude_patterns = []
+# The local build output sits inside the source tree (docs/source/build)
+exclude_patterns = ['build']
 source_suffix = {
     '.rst': 'restructuredtext',
     '.md': 'markdown',
 }
-
 
 
 # -- Options for HTML output -------------------------------------------------
@@ -40,6 +41,19 @@ source_suffix = {
 
 html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
+html_css_files = ['css/custom.css']
+# LASP logos are used with LASP permission
+html_logo = '_static/lasp-logo-reverse.svg'
+html_favicon = '_static/lasp-seal.svg'
+
+# "Edit on GitHub" link on every page, opening the page's source on main
+html_context = {
+    'display_github': True,
+    'github_user': 'lasp',
+    'github_repo': 'developer-guide',
+    'github_version': 'main',
+    'conf_py_path': '/docs/source/',
+}
 
 
 # -- Link check (sphinx-build -b linkcheck) ----------------------------------
@@ -56,8 +70,3 @@ linkcheck_ignore = [
     r'https://fedorarepository\.org/.*',
     r'https://midas\.umich\.edu/.*',
 ]
-
-
-# Add the custom CSS file to the list of stylesheets
-def setup(app):
-    app.add_css_file('css/custom.css')

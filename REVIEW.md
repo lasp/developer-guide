@@ -9,7 +9,7 @@ In short, a reviewer checks that a change is:
 - **Public and safe:** nothing internal, export controlled or personal, including in screenshots.
 - **LASP-specific:** how LASP applies a practice and what teams learned, with curated links and short excerpts for
   upstream material rather than long tutorials.
-- **Easy to find:** started from the page template, placed in the right section and listed in its toctree.
+- **Easy to find:** started from the page template, placed in the right section, listed with a toctree entry on its section page.
 - **Clear and accurate:** defined acronyms, short paragraphs, and correct information. An incomplete page is fine; a
   wrong one isn't.
 

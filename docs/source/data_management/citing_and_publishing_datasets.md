@@ -1,6 +1,6 @@
 # Publishing and Citing Datasets
 
-This guideline supports Data Systems workflows by ensuring datasets referenced in publications are
+This guideline supports LASP's data workflows by ensuring datasets referenced in publications are
 openly accessible, properly identified with DOIs, and cited according to community standards. It
 aligns with publisher and funder policies and promotes scientific reproducibility.
 

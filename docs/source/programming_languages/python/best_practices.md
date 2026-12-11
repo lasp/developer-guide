@@ -1,6 +1,6 @@
 # Python Best Practices
 
-Some Python terminology that a user might encounter, particularly when working through this Python guide.
+Style, anti-patterns, testing and exception handling for Python code at LASP.
 
 ## Purpose
 

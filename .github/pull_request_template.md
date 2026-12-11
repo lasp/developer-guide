@@ -8,6 +8,8 @@ Include a ticket number and link to the issue this pull request addresses (if ap
 
 ## Checklist before requesting a review
 
+Reviewers check the items in [REVIEW.md](https://github.com/lasp/developer-guide/blob/main/REVIEW.md).
+
 - [ ] Did you update the index.rst to show your page in the table of contents?
 - [ ] Did you remove any internal LASP resources, links, keys, or sensitive information?
 - [ ] Did you ensure your contribution is general and not user- or case-specific?

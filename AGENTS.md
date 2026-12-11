@@ -104,6 +104,11 @@ Every guideline page should have these sections (in order):
   when there are any. Broken links on pages the PR doesn't change never fail it.
 - ReadTheDocs builds a preview for each PR and publishes `main`; no manual deployment step exists.
 
+## Reviewing
+
+The review criteria are in `.github/instructions/review.instructions.md`, which Copilot code review reads;
+`REVIEW.md` summarizes them for people.
+
 ## Public-safe rule
 
 The guide is public. Never add internal hostnames, links to internal tools, credentials, staff contact details,

@@ -1,5 +1,5 @@
-Welcome to the LASP Developer's Guide!
-======================================
+LASP Developer Guide
+====================
 
 Purpose
 -------
@@ -24,10 +24,10 @@ across individuals and teams. We can collectively determine "how we work best" a
 version-controlled repository with access to the collaborative tools that GitHub provides.
 
 Through this guide, we seek to promote a culture of continuous improvement, where feedback is encouraged, and processes
-are regularly reviewed and updated to reflect evolving industry standards and emerging technologies - these are a living
+are regularly reviewed and updated to reflect evolving industry standards and emerging technologies - these are living
 documents!
 
-Another goal to provide an equal footing for all people, regardless of their background and skill levels. Having
+Another goal is to provide an equal footing for all people, regardless of their background and skill levels. Having
 accessible, well-documented guidelines available to all people associated with the lab is a way to ensure all employees
 (and students), regardless of background, have the same access to information. The lack of diversity within the fields
 represented in Data Systems can be accounted for, in part, by how accessible - or not - the fields are. Prohibitive
@@ -50,8 +50,8 @@ Contents
 .. toctree::
    :maxdepth: 1
 
-   how_to_write_docs
-   licensing
    programming_languages/index
    data_management/index
    workflows/index
+   licensing
+   Contributing <how_to_write_docs>

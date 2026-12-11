@@ -37,6 +37,9 @@ poetry run pre-commit install   # wire up the git commit hooks
 ### Build docs locally
 
 ```bash
+# Live preview at http://127.0.0.1:8000, rebuilt on every save
+poetry run sphinx-autobuild docs/source docs/source/build
+
 # Standard preview build (lenient — shows warnings but does not fail)
 poetry run sphinx-build -n docs/source docs/source/build
 open docs/source/build/index.html

@@ -9,7 +9,8 @@ contents of the developer guide, see the developer guide homepage here:
 
 ### First-time setup
 
-The build needs Python 3.11 or newer. After cloning the repo, run these commands once:
+The build needs Python 3.11 or newer. The markdownlint hook runs on your system Node, which must be 22.22.2+ or 24.15+.
+After cloning the repo, run these commands once:
 
 ```bash
 pip install poetry
@@ -30,6 +31,14 @@ poetry run pre-commit install    # wires up the git commit hooks
 6. Push and open a pull request
 
 ### Previewing docs locally
+
+For a live preview that rebuilds and reloads the page each time you save a file:
+
+```bash
+poetry run sphinx-autobuild docs/source docs/source/build
+```
+
+Then open <http://127.0.0.1:8000>. For a one-off build instead:
 
 ```bash
 poetry run sphinx-build -n docs/source docs/source/build
@@ -79,9 +88,9 @@ These automated checks run on every PR:
 1. **GitHub Actions — "Build Sphinx docs"** (~2 min): builds the docs with warnings-as-errors.
    Click **Details** on the check to see the full Sphinx output in the job summary.
 
-2. **ReadTheDocs — "docs/readthedocs.com"** (~5–8 min): builds a live preview of exactly what
+2. **Read the Docs** (~5–8 min): builds a live preview of exactly what
    the docs will look like if merged. Click **Details** for a direct URL you can open in any
-   browser — no login or download required.
+   browser — no login or download required. A comment on the PR also links the preview.
 
 3. **pre-commit.ci**: runs the pre-commit hooks and pushes any automatic fixes to the PR branch. Pull those
    commits before pushing further changes.

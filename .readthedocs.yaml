@@ -9,6 +9,9 @@ build:
   tools:
     python: "3.13"
   jobs:
+    post_checkout:
+      # Full history: each page's footer date comes from its last commit
+      - git fetch --unshallow || true
     post_create_environment:
       # Install poetry
       # https://python-poetry.org/docs/#installing-manually

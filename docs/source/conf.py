@@ -69,4 +69,6 @@ linkcheck_ignore = [
     r'https://www\.biorxiv\.org/.*',
     r'https://fedorarepository\.org/.*',
     r'https://midas\.umich\.edu/.*',
+    r'https://scholar\.colorado\.edu/.*',
+    r'https://www\.earthdata\.nasa\.gov/.*'
 ]

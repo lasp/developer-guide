@@ -24,7 +24,7 @@ pages from several directories without moving files (moving a file changes its U
 |---|---|---|
 | Start here | `about.md` | |
 | Writing Code | `programming_languages/index.md` | `programming_languages/python/`, `programming_languages/java/` |
-| Development Workflow | `workflows/index.md` | `workflows/open_source/` (shown as "Collaborating on GitHub"), `workflows/docker/`, `workflows/generative_ai_tools/` |
+| Development Workflow | `workflows/index.md` | `workflows/open_source/` (shown as "Collaborating on Code"), `workflows/docker/`, `workflows/generative_ai_tools/` |
 | Working with Data | `data_management/index.md` | `data_management/`, `data_management/file_formats/` |
 | Publishing and Sharing | `publishing/index.md` | `licensing.md`, `workflows/open_source/citing_software.md`, `data_management/citing_and_publishing_datasets.md`, `data_management/digital_object_identifiers.md` |
 | Contributing | `contributing.md` | `how_to_write_docs.md`, and a link to `REVIEW.md` |

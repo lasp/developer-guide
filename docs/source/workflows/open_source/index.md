@@ -1,4 +1,4 @@
-# Collaborating on GitHub
+# Collaborating on Code
 
 - [LASP GitHub Organization](lasp_github_org.md): What belongs in the public `lasp` organization and the rules for repositories there.
 - [Pull Requests and Review](pull_requests.md): The checklist for opening a pull request and what reviewers look for.

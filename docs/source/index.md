@@ -2,7 +2,7 @@
 
 How software is built at LASP, for anyone who writes it: flight software, mission operations, web or data systems.
 Each page covers how LASP applies a common practice in its own work, and links to the tool's own documentation for the
-rest. These are recommendations, not mandates.
+rest. A team without its own standards can start from these.
 
 ```{admonition} New here?
 :class: tip

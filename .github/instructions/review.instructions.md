@@ -46,7 +46,8 @@ The guide is public, and the hooks catch only some of what can't be published.
   restate upstream documentation at length, and suggest a link instead.
 - Lessons learned are welcome: what a team tried, what worked and what didn't, and what it would do again. They are the
   kind of content only LASP can provide.
-- Guidelines are recommendations, not mandates.
+- The page recommends practices clearly enough that a team without its own standards can adopt them, and leaves room
+  for each team to tailor them.
 - The page doesn't repeat another page in the guide; it links to it.
 
 ### Easy to find

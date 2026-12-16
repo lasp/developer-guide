@@ -100,7 +100,7 @@ Every guideline page should have these sections (in order):
 - **Codespell**: runs on `.md`, `.rst`, `.yml`; `nd`, `ND`, `SORCE` and `sav` are allowed (`--ignore-words-list` in
   `.pre-commit-config.yaml`, mirrored in `pyproject.toml`).
 - **Markdown only**: every page, section pages included, is `.md`; `toctree`s use MyST's `{toctree}` directive.
-- **Scope**: guidelines are recommendations, not mandates. Focus on "How do I apply this concept in my work at LASP?" rather than re-explaining broadly documented topics.
+- **Scope**: pages recommend practices clearly enough that a team without its own standards can adopt them. Focus on "How do I apply this concept in my work at LASP?" rather than re-explaining broadly documented topics.
 
 ## CI
 

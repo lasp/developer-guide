@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: LASP Developer Guide
+message: >-
+  If you use this guide, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - name: Laboratory for Atmospheric and Space Physics
+    city: Boulder
+    country: US
+    website: "https://lasp.colorado.edu/"
+  - name: LASP Developer Guide contributors
+repository-code: "https://github.com/lasp/developer-guide"
+url: "https://lasp-developer-guide.readthedocs.io/"
+abstract: >-
+  Guidelines for anyone who writes software at the Laboratory for
+  Atmospheric and Space Physics: flight software, mission operations,
+  web and data systems.
+keywords:
+  - software development
+  - research software
+  - best practices
+license: MIT

@@ -13,7 +13,9 @@ Published at <https://lasp-developer-guide.readthedocs.io/> via ReadTheDocs on e
 - **Build output**: `docs/source/build/` (gitignored, not committed).
 - **Plain-text copies**: each build also writes `llms.txt` (a list of every page) and `llms-full.txt` (every page in
   one file), and serves each page's Markdown source under `_sources/` (`sphinx-llms-txt`).
-- **Sphinx config**: `docs/source/conf.py` — uses `myst_parser` for Markdown sources.
+- **Sphinx config**: `docs/source/conf.py` — uses `myst_parser` for Markdown sources and the Sphinx Book Theme
+  (`sphinx-book-theme`), light by default with a dark toggle. Each page's footer shows the date of its last commit
+  (`sphinx-last-updated-by-git`), so builds need the full git history; CI and ReadTheDocs fetch it.
 
 ### Content Sections (in `docs/source/`)
 

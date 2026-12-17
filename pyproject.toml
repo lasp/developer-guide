@@ -13,7 +13,7 @@ authors = [
     {name = "Veronica Martinez", email = "Veronica.Martinez@lasp.colorado.edu"},
     {name = "Alex Ware", email = "Alex.Ware@lasp.colorado.edu"}]
 readme = "README.md"
-requires-python = ">=3.11,<4"
+requires-python = ">=3.11.5,<4"
 license = "MIT"
 keywords = ["LASP", "Developer Guide", "Software"]
 classifiers = [

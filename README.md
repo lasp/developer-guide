@@ -22,7 +22,7 @@ A browser edit needs no local hooks: pre-commit.ci runs them on the pull request
 
 ### First-time setup
 
-The build needs Python 3.11 or newer. The markdownlint hook runs on your system Node, which must be 22.22.2+ or 24.15+.
+The build needs Python 3.11.5 or newer. The markdownlint hook runs on your system Node, which must be 22.22.2+ or 24.15+.
 After cloning the repo, run these commands once:
 
 ```bash

@@ -1,5 +1,7 @@
 # developer-guide
 
+[![DOI](https://zenodo.org/badge/github/784904902.svg)](https://doi.org/10.5281/zenodo.25311733)
+
 This repository contains the source code for the LASP developer guide. This README serves as a
 guide for those who wish to contribute. For more information about purpose, motivation, scope, and
 contents of the developer guide, see the developer guide homepage here:

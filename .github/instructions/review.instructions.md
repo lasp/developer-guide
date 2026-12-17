@@ -46,13 +46,14 @@ The guide is public, and the hooks catch only some of what can't be published.
   restate upstream documentation at length, and suggest a link instead.
 - Lessons learned are welcome: what a team tried, what worked and what didn't, and what it would do again. They are the
   kind of content only LASP can provide.
-- Guidelines are recommendations, not mandates.
+- The page recommends practices clearly enough that a team without its own standards can adopt them, and leaves room
+  for each team to tailor them.
 - The page doesn't repeat another page in the guide; it links to it.
 
 ### Easy to find
 
 - A new guideline page starts from `guideline_template.md` and keeps its sections.
-- The page sits in the section that fits its topic, with an entry in that section's toctree.
+- The page sits in the section that fits its topic, listed with a one-line description and a toctree entry on that section's `index.md`.
 - The title says what the page covers. A new top-level section or a catch-all page needs an issue discussing it first.
 
 ### Clear

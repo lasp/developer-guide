@@ -5,7 +5,7 @@ proprietary or free and open source.
 
 ## Purpose for this guideline
 
-In Data Systems, many of our code repositories are open source. An open source license gives others explicit permission
+Many LASP code repositories are open source. An open source license gives others explicit permission
 to use any part of the code legally. This guide provides options for choosing the right license for your project.
 
 ## Options for this guideline
@@ -29,7 +29,7 @@ preserve the same rights as the original work. So, if it is an open-source progr
 in your closed-source program. Because of this, many people don’t consider this as “open” as the more permissive
 licenses that would allow someone else to use their code in a commercial closed-source product.
 
-In general, choose a permissive license for your project in Data Systems.
+In general, choose a permissive license for an open source project.
 
 Some fairly common options:
 

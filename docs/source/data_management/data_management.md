@@ -1,7 +1,7 @@
 # Managing Data: Storage, Format, Access
 
 This guide covers storage options, data format choices, and access protocols for datasets to ensure that datasets are
-managed in ways that meet open science principles and institutional requirements. It supports Data Systems workflows by
+managed in ways that meet open science principles and institutional requirements. It supports LASP's data workflows by
 improving data accessibility, promoting reproducibility, and enhancing usability and compliance with funder and
 publisher requirements.
 

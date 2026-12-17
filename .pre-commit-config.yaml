@@ -5,12 +5,9 @@ ci:
   # Hooks that can auto-fix: end-of-file-fixer, trailing-whitespace,
   #   mixed-line-ending, markdownlint (--fix), codespell (--write-changes).
   # Hooks that only detect (still require a human fix): check-yaml,
-  #   check-merge-conflict, rstcheck, yamllint.
+  #   check-merge-conflict, yamllint.
   autofix_prs: true
   autoupdate_schedule: 'quarterly'
-  # rstcheck needs a full Sphinx/Poetry environment that pre-commit.ci
-  # doesn't have — skip it there and let docs.yml in GitHub Actions cover it.
-  skip: [rstcheck]
 
 repos:
   # ---------------------------------------------------------------------------
@@ -48,16 +45,6 @@ repos:
         # --fix auto-corrects issues with a safe mechanical fix.
         # Issues requiring human judgement are still reported as errors.
         args: [--fix, --config, .markdownlint.yaml]
-
-  # ---------------------------------------------------------------------------
-  # reStructuredText validation (toctree, directives, broken references)
-  # ---------------------------------------------------------------------------
-  - repo: https://github.com/rstcheck/rstcheck
-    rev: v6.3.0
-    hooks:
-      - id: rstcheck
-        additional_dependencies: ['rstcheck-core', 'sphinx']
-        args: [--report-level=warning]
 
   # ---------------------------------------------------------------------------
   # YAML linting — catches style issues in workflow files and config
